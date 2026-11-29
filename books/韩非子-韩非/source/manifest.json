@@ -1,0 +1,387 @@
+[
+  {
+    "chapter": 1,
+    "title": "初见秦",
+    "slug": "chujianqin",
+    "chars": 1967,
+    "file": "chapters/ch001.txt"
+  },
+  {
+    "chapter": 2,
+    "title": "存韩",
+    "slug": "cunhan",
+    "chars": 1927,
+    "file": "chapters/ch002.txt"
+  },
+  {
+    "chapter": 3,
+    "title": "难言",
+    "slug": "nanyan",
+    "chars": 693,
+    "file": "chapters/ch003.txt"
+  },
+  {
+    "chapter": 4,
+    "title": "爱臣",
+    "slug": "aichen",
+    "chars": 452,
+    "file": "chapters/ch004.txt"
+  },
+  {
+    "chapter": 5,
+    "title": "主道",
+    "slug": "zhudao",
+    "chars": 1005,
+    "file": "chapters/ch005.txt"
+  },
+  {
+    "chapter": 6,
+    "title": "有度",
+    "slug": "youdu",
+    "chars": 1729,
+    "file": "chapters/ch006.txt"
+  },
+  {
+    "chapter": 7,
+    "title": "二柄",
+    "slug": "erbing",
+    "chars": 1041,
+    "file": "chapters/ch007.txt"
+  },
+  {
+    "chapter": 8,
+    "title": "扬权",
+    "slug": "yangquan",
+    "chars": 1605,
+    "file": "chapters/ch008.txt"
+  },
+  {
+    "chapter": 9,
+    "title": "八奸",
+    "slug": "bajian",
+    "chars": 1390,
+    "file": "chapters/ch009.txt"
+  },
+  {
+    "chapter": 10,
+    "title": "十过",
+    "slug": "shiguo",
+    "chars": 5928,
+    "file": "chapters/ch010.txt"
+  },
+  {
+    "chapter": 11,
+    "title": "孤愤",
+    "slug": "gufen",
+    "chars": 1652,
+    "file": "chapters/ch011.txt"
+  },
+  {
+    "chapter": 12,
+    "title": "说难",
+    "slug": "shuonan",
+    "chars": 1444,
+    "file": "chapters/ch012.txt"
+  },
+  {
+    "chapter": 13,
+    "title": "和氏",
+    "slug": "heshi",
+    "chars": 709,
+    "file": "chapters/ch013.txt"
+  },
+  {
+    "chapter": 14,
+    "title": "奸劫弑臣",
+    "slug": "jianjieshichen",
+    "chars": 3661,
+    "file": "chapters/ch014.txt"
+  },
+  {
+    "chapter": 15,
+    "title": "亡征",
+    "slug": "wangzheng",
+    "chars": 1508,
+    "file": "chapters/ch015.txt"
+  },
+  {
+    "chapter": 16,
+    "title": "三守",
+    "slug": "sanshou",
+    "chars": 499,
+    "file": "chapters/ch016.txt"
+  },
+  {
+    "chapter": 17,
+    "title": "备内",
+    "slug": "beina",
+    "chars": 1034,
+    "file": "chapters/ch017.txt"
+  },
+  {
+    "chapter": 18,
+    "title": "南面",
+    "slug": "nanmian",
+    "chars": 1010,
+    "file": "chapters/ch018.txt"
+  },
+  {
+    "chapter": 19,
+    "title": "饰邪",
+    "slug": "shixie",
+    "chars": 2380,
+    "file": "chapters/ch019.txt"
+  },
+  {
+    "chapter": 20,
+    "title": "解老",
+    "slug": "jielao",
+    "chars": 7226,
+    "file": "chapters/ch020.txt"
+  },
+  {
+    "chapter": 21,
+    "title": "喻老",
+    "slug": "yulao",
+    "chars": 3221,
+    "file": "chapters/ch021.txt"
+  },
+  {
+    "chapter": 22,
+    "title": "说林上",
+    "slug": "shuolinshang",
+    "chars": 3656,
+    "file": "chapters/ch022.txt"
+  },
+  {
+    "chapter": 23,
+    "title": "说林下",
+    "slug": "shuolinxia",
+    "chars": 3332,
+    "file": "chapters/ch023.txt"
+  },
+  {
+    "chapter": 24,
+    "title": "观行",
+    "slug": "guanxing",
+    "chars": 391,
+    "file": "chapters/ch024.txt"
+  },
+  {
+    "chapter": 25,
+    "title": "安危",
+    "slug": "anwei",
+    "chars": 941,
+    "file": "chapters/ch025.txt"
+  },
+  {
+    "chapter": 26,
+    "title": "守道",
+    "slug": "shoudao",
+    "chars": 823,
+    "file": "chapters/ch026.txt"
+  },
+  {
+    "chapter": 27,
+    "title": "用人",
+    "slug": "yongren",
+    "chars": 1203,
+    "file": "chapters/ch027.txt"
+  },
+  {
+    "chapter": 28,
+    "title": "功名",
+    "slug": "gongming",
+    "chars": 587,
+    "file": "chapters/ch028.txt"
+  },
+  {
+    "chapter": 29,
+    "title": "大体",
+    "slug": "dati",
+    "chars": 517,
+    "file": "chapters/ch029.txt"
+  },
+  {
+    "chapter": 30,
+    "title": "内储说上七术",
+    "slug": "ncssqs",
+    "chars": 6540,
+    "file": "chapters/ch030.txt"
+  },
+  {
+    "chapter": 31,
+    "title": "内储说下六微",
+    "slug": "ncsxlw",
+    "chars": 5491,
+    "file": "chapters/ch031.txt"
+  },
+  {
+    "chapter": 32,
+    "title": "外储说左上",
+    "slug": "wcszs",
+    "chars": 7531,
+    "file": "chapters/ch032.txt"
+  },
+  {
+    "chapter": 33,
+    "title": "外储说左下",
+    "slug": "wcszx",
+    "chars": 4948,
+    "file": "chapters/ch033.txt"
+  },
+  {
+    "chapter": 34,
+    "title": "外储说右上",
+    "slug": "wcsys",
+    "chars": 7131,
+    "file": "chapters/ch034.txt"
+  },
+  {
+    "chapter": 35,
+    "title": "外储说右下",
+    "slug": "wcsyx",
+    "chars": 5029,
+    "file": "chapters/ch035.txt"
+  },
+  {
+    "chapter": 36,
+    "title": "难一",
+    "slug": "nanyi",
+    "chars": 4163,
+    "file": "chapters/ch036.txt"
+  },
+  {
+    "chapter": 37,
+    "title": "难二",
+    "slug": "naner",
+    "chars": 3123,
+    "file": "chapters/ch037.txt"
+  },
+  {
+    "chapter": 38,
+    "title": "难三",
+    "slug": "nansan",
+    "chars": 3780,
+    "file": "chapters/ch038.txt"
+  },
+  {
+    "chapter": 39,
+    "title": "难四",
+    "slug": "nansi",
+    "chars": 2055,
+    "file": "chapters/ch039.txt"
+  },
+  {
+    "chapter": 40,
+    "title": "难势",
+    "slug": "nanshi",
+    "chars": 1651,
+    "file": "chapters/ch040.txt"
+  },
+  {
+    "chapter": 41,
+    "title": "问辩",
+    "slug": "wenbian",
+    "chars": 491,
+    "file": "chapters/ch041.txt"
+  },
+  {
+    "chapter": 42,
+    "title": "问田",
+    "slug": "wentian",
+    "chars": 496,
+    "file": "chapters/ch042.txt"
+  },
+  {
+    "chapter": 43,
+    "title": "定法",
+    "slug": "dingfa",
+    "chars": 959,
+    "file": "chapters/ch043.txt"
+  },
+  {
+    "chapter": 44,
+    "title": "说疑",
+    "slug": "shuoyi",
+    "chars": 3017,
+    "file": "chapters/ch044.txt"
+  },
+  {
+    "chapter": 45,
+    "title": "诡使",
+    "slug": "guishi",
+    "chars": 1695,
+    "file": "chapters/ch045.txt"
+  },
+  {
+    "chapter": 46,
+    "title": "六反",
+    "slug": "liufan",
+    "chars": 2558,
+    "file": "chapters/ch046.txt"
+  },
+  {
+    "chapter": 47,
+    "title": "八说",
+    "slug": "bashuo",
+    "chars": 2263,
+    "file": "chapters/ch047.txt"
+  },
+  {
+    "chapter": 48,
+    "title": "八经",
+    "slug": "bajing",
+    "chars": 2650,
+    "file": "chapters/ch048.txt"
+  },
+  {
+    "chapter": 49,
+    "title": "五蠹",
+    "slug": "wudu",
+    "chars": 4877,
+    "file": "chapters/ch049.txt"
+  },
+  {
+    "chapter": 50,
+    "title": "显学",
+    "slug": "xianxue",
+    "chars": 2677,
+    "file": "chapters/ch050.txt"
+  },
+  {
+    "chapter": 51,
+    "title": "忠孝",
+    "slug": "zhongxiao",
+    "chars": 1614,
+    "file": "chapters/ch051.txt"
+  },
+  {
+    "chapter": 52,
+    "title": "人主",
+    "slug": "renzhu",
+    "chars": 849,
+    "file": "chapters/ch052.txt"
+  },
+  {
+    "chapter": 53,
+    "title": "饬令",
+    "slug": "chiling",
+    "chars": 522,
+    "file": "chapters/ch053.txt"
+  },
+  {
+    "chapter": 54,
+    "title": "心度",
+    "slug": "xindu",
+    "chars": 668,
+    "file": "chapters/ch054.txt"
+  },
+  {
+    "chapter": 55,
+    "title": "制分",
+    "slug": "zhifen",
+    "chars": 769,
+    "file": "chapters/ch055.txt"
+  }
+]

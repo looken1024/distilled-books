@@ -1,0 +1,23 @@
+[
+  {
+    "chapter": 1,
+    "title": "卷上 · 九徵 体别 流业 材理",
+    "source_id": "1l4bs6xz6czen",
+    "chars": 4475,
+    "file": "chapters/ch001.txt"
+  },
+  {
+    "chapter": 2,
+    "title": "卷中 · 材能 利害 接识 英雄 八观",
+    "source_id": "1l4bs70dyuyie",
+    "chars": 5414,
+    "file": "chapters/ch002.txt"
+  },
+  {
+    "chapter": 3,
+    "title": "卷下 · 七缪 效难 释争",
+    "source_id": "1l4bs72q6jxub",
+    "chars": 3969,
+    "file": "chapters/ch003.txt"
+  }
+]
