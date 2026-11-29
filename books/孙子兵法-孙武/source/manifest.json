@@ -1,0 +1,80 @@
+[
+  {
+    "chapter": 1,
+    "title": "第1篇 始计篇",
+    "chars": 442,
+    "file": "chapters/ch001.txt"
+  },
+  {
+    "chapter": 2,
+    "title": "第2篇 作战篇",
+    "chars": 430,
+    "file": "chapters/ch002.txt"
+  },
+  {
+    "chapter": 3,
+    "title": "第3篇 谋攻篇",
+    "chars": 534,
+    "file": "chapters/ch003.txt"
+  },
+  {
+    "chapter": 4,
+    "title": "第4篇 军形篇",
+    "chars": 396,
+    "file": "chapters/ch004.txt"
+  },
+  {
+    "chapter": 5,
+    "title": "第5篇 兵势篇",
+    "chars": 428,
+    "file": "chapters/ch005.txt"
+  },
+  {
+    "chapter": 6,
+    "title": "第6篇 虚实篇",
+    "chars": 740,
+    "file": "chapters/ch006.txt"
+  },
+  {
+    "chapter": 7,
+    "title": "第7篇 军争篇",
+    "chars": 591,
+    "file": "chapters/ch007.txt"
+  },
+  {
+    "chapter": 8,
+    "title": "第8篇 九变篇",
+    "chars": 295,
+    "file": "chapters/ch008.txt"
+  },
+  {
+    "chapter": 9,
+    "title": "第9篇 行军篇",
+    "chars": 795,
+    "file": "chapters/ch009.txt"
+  },
+  {
+    "chapter": 10,
+    "title": "第10篇 地形篇",
+    "chars": 695,
+    "file": "chapters/ch010.txt"
+  },
+  {
+    "chapter": 11,
+    "title": "第11篇 九地篇",
+    "chars": 1354,
+    "file": "chapters/ch011.txt"
+  },
+  {
+    "chapter": 12,
+    "title": "第12篇 火攻篇",
+    "chars": 351,
+    "file": "chapters/ch012.txt"
+  },
+  {
+    "chapter": 13,
+    "title": "第13篇 用间篇",
+    "chars": 580,
+    "file": "chapters/ch013.txt"
+  }
+]
