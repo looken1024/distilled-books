@@ -1,0 +1,282 @@
+[
+  {
+    "chapter": 1,
+    "title": "君道第一 为君之道",
+    "slug": "jundao",
+    "chars": 5077,
+    "file": "chapters/ch001.txt"
+  },
+  {
+    "chapter": 2,
+    "title": "政体第二 肯定魏征的作用",
+    "slug": "zhengti",
+    "chars": 7603,
+    "file": "chapters/ch002.txt"
+  },
+  {
+    "chapter": 3,
+    "title": "任贤第三 介绍“八贤”",
+    "slug": "renxian",
+    "chars": 9595,
+    "file": "chapters/ch003.txt"
+  },
+  {
+    "chapter": 4,
+    "title": "求谏第四 鼓励臣下谏言",
+    "slug": "qiujian",
+    "chars": 4447,
+    "file": "chapters/ch004.txt"
+  },
+  {
+    "chapter": 5,
+    "title": "纳谏第五 懂得纳谏",
+    "slug": "najian",
+    "chars": 5250,
+    "file": "chapters/ch005.txt"
+  },
+  {
+    "chapter": 6,
+    "title": "君臣鉴戒第六 提请臣子以史为鉴",
+    "slug": "junjianjie",
+    "chars": 7046,
+    "file": "chapters/ch006.txt"
+  },
+  {
+    "chapter": 7,
+    "title": "择官第七 寻才用人",
+    "slug": "zeguan",
+    "chars": 7298,
+    "file": "chapters/ch007.txt"
+  },
+  {
+    "chapter": 8,
+    "title": "封建第八 叙述分封政策",
+    "slug": "fengjian",
+    "chars": 4876,
+    "file": "chapters/ch008.txt"
+  },
+  {
+    "chapter": 9,
+    "title": "太子诸王定分第九 确定皇室继承人",
+    "slug": "taizizhuwang",
+    "chars": 2211,
+    "file": "chapters/ch009.txt"
+  },
+  {
+    "chapter": 10,
+    "title": "尊敬师傅第十 要求太子等尊敬师傅",
+    "slug": "zunjingshifu",
+    "chars": 3979,
+    "file": "chapters/ch010.txt"
+  },
+  {
+    "chapter": 11,
+    "title": "教戒太子诸王第十一 严管皇家子弟",
+    "slug": "jiaojietaizi",
+    "chars": 2992,
+    "file": "chapters/ch011.txt"
+  },
+  {
+    "chapter": 12,
+    "title": "谏太子第十二 择贤辅佐太子",
+    "slug": "jiantaizi",
+    "chars": 6310,
+    "file": "chapters/ch012.txt"
+  },
+  {
+    "chapter": 13,
+    "title": "仁义第十三 仁义治国",
+    "slug": "renyi",
+    "chars": 1066,
+    "file": "chapters/ch013.txt"
+  },
+  {
+    "chapter": 14,
+    "title": "忠义第十四 忠义为人",
+    "slug": "zhongyi",
+    "chars": 4758,
+    "file": "chapters/ch014.txt"
+  },
+  {
+    "chapter": 15,
+    "title": "孝友第十五 赞扬“孝”臣",
+    "slug": "xiaoyou",
+    "chars": 1006,
+    "file": "chapters/ch015.txt"
+  },
+  {
+    "chapter": 16,
+    "title": "公平第十六 处事公正",
+    "slug": "gongping",
+    "chars": 11803,
+    "file": "chapters/ch016.txt"
+  },
+  {
+    "chapter": 17,
+    "title": "诚信第十七 待人以诚",
+    "slug": "chengxin",
+    "chars": 3601,
+    "file": "chapters/ch017.txt"
+  },
+  {
+    "chapter": 18,
+    "title": "俭约第十八 不可铺张浪费",
+    "slug": "jianyue",
+    "chars": 3082,
+    "file": "chapters/ch018.txt"
+  },
+  {
+    "chapter": 19,
+    "title": "谦让第十九 为人谦逊礼让",
+    "slug": "qianrang",
+    "chars": 1367,
+    "file": "chapters/ch019.txt"
+  },
+  {
+    "chapter": 20,
+    "title": "仁恻第二十 常怀恻隐之心",
+    "slug": "rence",
+    "chars": 984,
+    "file": "chapters/ch020.txt"
+  },
+  {
+    "chapter": 21,
+    "title": "慎所好第二十一 不可玩物丧志",
+    "slug": "shensuohao",
+    "chars": 1331,
+    "file": "chapters/ch021.txt"
+  },
+  {
+    "chapter": 22,
+    "title": "慎言语第二十二 说话不随意",
+    "slug": "shenyanyu",
+    "chars": 1621,
+    "file": "chapters/ch022.txt"
+  },
+  {
+    "chapter": 23,
+    "title": "杜谗邪第二十三 不能轻信谗言",
+    "slug": "duchenxie",
+    "chars": 2951,
+    "file": "chapters/ch023.txt"
+  },
+  {
+    "chapter": 24,
+    "title": "悔过第二十四 懂得反思",
+    "slug": "huiguo-ershisi",
+    "chars": 1120,
+    "file": "chapters/ch024.txt"
+  },
+  {
+    "chapter": 25,
+    "title": "奢纵第二十五 不能霸道娇纵",
+    "slug": "shezong",
+    "chars": 2597,
+    "file": "chapters/ch025.txt"
+  },
+  {
+    "chapter": 26,
+    "title": "贪鄙第二十六 贪欲是罪恶的源泉",
+    "slug": "tanbi",
+    "chars": 2144,
+    "file": "chapters/ch026.txt"
+  },
+  {
+    "chapter": 27,
+    "title": "崇儒学第二十七 推崇儒家思想",
+    "slug": "chongruxue",
+    "chars": 2233,
+    "file": "chapters/ch027.txt"
+  },
+  {
+    "chapter": 28,
+    "title": "文史第二十八 治国以史为鉴",
+    "slug": "wenshi",
+    "chars": 1583,
+    "file": "chapters/ch028.txt"
+  },
+  {
+    "chapter": 29,
+    "title": "礼乐第二十九 做人的纲常伦理",
+    "slug": "liyue",
+    "chars": 6830,
+    "file": "chapters/ch029.txt"
+  },
+  {
+    "chapter": 30,
+    "title": "务农第三十 以农为本",
+    "slug": "wunong",
+    "chars": 1432,
+    "file": "chapters/ch030.txt"
+  },
+  {
+    "chapter": 31,
+    "title": "刑法第三十一 刑罚的意义",
+    "slug": "xingfa",
+    "chars": 6856,
+    "file": "chapters/ch031.txt"
+  },
+  {
+    "chapter": 32,
+    "title": "赦令第三十二 赦免颁布不能随意",
+    "slug": "sheling",
+    "chars": 2086,
+    "file": "chapters/ch032.txt"
+  },
+  {
+    "chapter": 33,
+    "title": "贡赋第三十三 不贪求贡赋",
+    "slug": "gongfu",
+    "chars": 1304,
+    "file": "chapters/ch033.txt"
+  },
+  {
+    "chapter": 34,
+    "title": "辨兴亡第三十四 前朝覆亡的原因",
+    "slug": "bianxingwang",
+    "chars": 1882,
+    "file": "chapters/ch034.txt"
+  },
+  {
+    "chapter": 35,
+    "title": "征伐第三十五 对外发动战争",
+    "slug": "zhengfa",
+    "chars": 8757,
+    "file": "chapters/ch035.txt"
+  },
+  {
+    "chapter": 36,
+    "title": "安边第三十六 安边之策",
+    "slug": "anbian",
+    "chars": 3610,
+    "file": "chapters/ch036.txt"
+  },
+  {
+    "chapter": 37,
+    "title": "行幸第三十七 减少巡游之举",
+    "slug": "xingxing",
+    "chars": 1817,
+    "file": "chapters/ch037.txt"
+  },
+  {
+    "chapter": 38,
+    "title": "畋猎第三十八 太宗野猎",
+    "slug": "tianlie",
+    "chars": 2421,
+    "file": "chapters/ch038.txt"
+  },
+  {
+    "chapter": 39,
+    "title": "灾祥第三十九 上天示吉兆",
+    "slug": "zaixiang",
+    "chars": 3517,
+    "file": "chapters/ch039.txt"
+  },
+  {
+    "chapter": 40,
+    "title": "慎终第四十 凡事应做到善始善终",
+    "slug": "shenzhong",
+    "chars": 7822,
+    "file": "chapters/ch040.txt"
+  }
+]

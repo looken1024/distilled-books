@@ -1,6 +1,6 @@
 # distilled-books
 
-把公版经典蒸馏成可执行 opencode skill 的本地知识库。当前收录 9 本/部，涵盖战略、执行、组织、治理、识人与沟通谈判，全部产物基于本地真实全文，不含凭记忆生成的摘录。
+把公版经典蒸馏成可执行 opencode skill 的本地知识库。当前收录 11 本/部，涵盖战略、执行、组织、治理、识人、沟通谈判与逆向思维，全部产物基于本地真实全文，不含凭记忆生成的摘录。
 
 ## 目录结构
 
@@ -8,7 +8,7 @@
 distilled-books/
 ├── README.md                 # 本文件：目录与产物说明
 ├── .gitignore                # 忽略下载中间 HTML、Python 缓存等
-├── books/                    # 每本书的完整蒸馏流水线产物（9 本）
+├── books/                    # 每本书的完整蒸馏流水线产物（11 本）
 │   └── <书名-作者>/
 │       ├── BOOK_OVERVIEW.md  # 阶段 0：Adler 四步法整书理解 + 核心命题
 │       ├── candidates/       # 阶段 1：五路并行提取的候选池
@@ -64,6 +64,8 @@ distilled-books/
 | 战国策 | `persuasion-negotiation` | 说服谈判：利益定位 / 名实 framing / 类比举证 / 约束 / 退出 / 时机 |
 | 韩非子 | `institution-power-design` | 制度治理：立规 / 核验 / 授权 / 激励 / 预警 / 迭代 |
 | 人物志 | `talent-assessment` | 识人用人：多源观察 / 优势盲区 / 岗位匹配 / 偏差排查 / 情境验证 |
+| 道德经 | `reversal-strategy` | 逆向柔性战略：反转识别 / 柔性穿透 / 不争定位 / 最小干预 / 知止 / 慎终 |
+| 贞观政要 | `governance-feedback` | 治理反馈：兼听 / 在场权 / 听而能改 / 信息保真 / 问责 / 复盘克终 |
 
 ## 使用方法
 
