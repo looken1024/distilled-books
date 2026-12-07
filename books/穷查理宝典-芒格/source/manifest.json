@@ -1,0 +1,28 @@
+{
+  "book": "穷查理宝典（方法论内核）",
+  "author": "Charles T. Munger",
+  "source_grade": "A-（公开发表、经授权的演讲全文）",
+  "note": "整书有版权，本蒸馏以构成其方法论内核的两篇芒格公开演讲为事实源，fs.blog 经 Peter Kaufman 与 Munger 书面授权全文。",
+  "files": [
+    {
+      "id": "psy",
+      "path": "source/01-psychology-of-human-misjudgment.md",
+      "title": "The Psychology of Human Misjudgment",
+      "title_zh": "人类误判心理学",
+      "venue": "哈佛演讲（1995 讲），2005 为《穷查理宝典》重写修订版",
+      "url": "https://fs.blog/great-talks/psychology-human-misjudgment/",
+      "chars": 159180,
+      "role": "心理学误判清单（25 倾向 + Lollapalooza + 反例 + 对策）"
+    },
+    {
+      "id": "ww",
+      "path": "source/02-elementary-worldly-wisdom.md",
+      "title": "A Lesson on Elementary, Worldly Wisdom As It Relates To Investment Management & Business",
+      "title_zh": "论基本的、普世的智慧",
+      "venue": "USC 马歇尔商学院演讲（1994）",
+      "url": "https://fs.blog/great-talks/a-lesson-on-worldly-wisdom/",
+      "chars": 82993,
+      "role": "多元思维模型格栅、微观经济模型、能力圈、冲浪、两轨分析、逆向"
+    }
+  ]
+}
