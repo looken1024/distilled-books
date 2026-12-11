@@ -1,0 +1,126 @@
+{
+  "book": "投资赢在不犯错",
+  "original_title": "How Not to Invest: The Ideas, Numbers, and Behaviors that Destroy Wealth – and How to Avoid Them",
+  "author": "Barry Ritholtz",
+  "editions": {
+    "en": "Harriman House, 2025-03-18",
+    "zh-Hant": "天下杂志, 2026-06-03, 译 许恬宁, 448 页, ISBN 9786267916001"
+  },
+  "source_grade": "B",
+  "fidelity": "medium",
+  "has_full_text": false,
+  "note": "电子书带 DRM，未取得完整正文。本蒸馏基于作者公开要点、出版社授权书摘与书评/访谈交叉验证；R 段为大意要点而非逐字原文，精确数据与轶事细节标 needs_review。",
+  "sources": [
+    {
+      "id": "S01",
+      "title": "The Biggest Ideas in How Not to Invest",
+      "type": "author-blog",
+      "url": "https://ritholtz.com/2025/03/biggest-ideas-in-hntii/",
+      "used_for": "全书骨架、10 大板块",
+      "fidelity": "high"
+    },
+    {
+      "id": "S02",
+      "title": "The 10 Most Important Ideas in How Not to Invest",
+      "type": "author-blog",
+      "url": "https://ritholtz.com/2026/05/10-most-important-ideas/",
+      "used_for": "核心命题、好建议",
+      "fidelity": "high"
+    },
+    {
+      "id": "S03",
+      "title": "How to Avoid Unforced Investment Errors",
+      "type": "author-blog",
+      "url": "https://ritholtz.com/2025/04/avoid-investment-errors/",
+      "used_for": "可避免错误、四类失败模式、后悔最小化",
+      "fidelity": "high"
+    },
+    {
+      "id": "S04",
+      "title": "《投资赢在不犯错》书籍页",
+      "type": "publisher",
+      "url": "https://books.cw.com.tw/book/1020",
+      "used_for": "书目信息、章节、推荐",
+      "fidelity": "high"
+    },
+    {
+      "id": "S05",
+      "title": "拿铁谬误书摘",
+      "type": "publisher-excerpt",
+      "url": "https://books.cw.com.tw/article/1553",
+      "used_for": "第4章数字素养、拿铁谬误",
+      "fidelity": "medium"
+    },
+    {
+      "id": "S06",
+      "title": "Cheers：拿铁谬误",
+      "type": "excerpt",
+      "url": "https://www.cheers.com.tw/article/article.action?id=5105655",
+      "used_for": "拿铁谬误四层拆解",
+      "fidelity": "medium"
+    },
+    {
+      "id": "S07",
+      "title": "Harper's Bazaar：8 类坏建议",
+      "type": "excerpt",
+      "url": "https://www.harpersbazaar.com/tw/culture/books/",
+      "used_for": "第1章坏建议分类",
+      "fidelity": "medium"
+    },
+    {
+      "id": "S08",
+      "title": "Michael Jameson Money 书评",
+      "type": "review",
+      "url": "https://michaeljamesonmoney.com/",
+      "used_for": "案例（Belfer、极简主义者）、结构",
+      "fidelity": "medium"
+    },
+    {
+      "id": "S09",
+      "title": "Escarpment Advisory 书评",
+      "type": "review",
+      "url": "https://www.escarpmentadvisory.ca/how-not-to-invest",
+      "used_for": "好建议、主题概览",
+      "fidelity": "medium"
+    },
+    {
+      "id": "S10",
+      "title": "Morningstar / Kiplinger 作者访谈",
+      "type": "interview",
+      "url": "https://www.morningstar.com/",
+      "used_for": "情绪（这也会过去）、好建议、投资哲学",
+      "fidelity": "high"
+    },
+    {
+      "id": "S11",
+      "title": "日文版目录（Pan Rolling）",
+      "type": "toc",
+      "url": "https://panrolling.com/",
+      "used_for": "十章结构与节标题",
+      "fidelity": "high"
+    },
+    {
+      "id": "S12",
+      "title": "英文版目录（Perlego）",
+      "type": "toc",
+      "url": "https://www.perlego.com/",
+      "used_for": "章节核对",
+      "fidelity": "high"
+    },
+    {
+      "id": "S13",
+      "title": "作者访谈合集",
+      "type": "interview",
+      "url": "https://ritholtz.com/",
+      "used_for": "绪论、媒体批判、行为金融",
+      "fidelity": "medium"
+    }
+  ],
+  "gaps": [
+    "无完整正文：R 段为大意，非逐字原文",
+    "精确数字未核：收益贡献比、行为差距、周期图表",
+    "轶事细节为转述：Belfer 三连亏、Yahoo 后悔最小化、极简主义者",
+    "好建议 F–K 仅有要点，缺展开",
+    "美国市场语境（TIPS/市政债/direct indexing/受托人）需本地化"
+  ]
+}
