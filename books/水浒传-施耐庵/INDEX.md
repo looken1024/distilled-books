@@ -15,10 +15,10 @@
 | 1.5 | [VERIFICATION.md](./VERIFICATION.md) | 三重验证：82 通过、4 术语降级；含回目校正 |
 | 1.5 | [rejected/terms-downgrade.md](./rejected/terms-downgrade.md) | 4 条术语降级理由 |
 | 2 | [shuihu-organization-loyalty/SKILL.md](./shuihu-organization-loyalty/SKILL.md) | RIA++ 六段：R / I / A1 / A2 / E / B |
-| 2.5 | [蒸馏知识库卡片](../../蒸馏知识库/cards/水浒传-施耐庵/card-shuihu-organization-loyalty.md) | L1 原子卡片 + 可证伪声明 |
-| 2.5 | [卡片索引](../../蒸馏知识库/cards/水浒传-施耐庵/_index.md) | 书级 L1 卡片清单 |
-| 2.5 | [主题：组织与忠诚](../../蒸馏知识库/topics/组织与忠诚.md) | 主题共识与跨书比对 |
-| 2.5 | [待验证假设](../../蒸馏知识库/synthesis/待验证假设.md) | 追加水浒可证伪假设一节 |
+| 2.5 | [知识卡片](../../knowledge-base/cards/水浒传-施耐庵/card-shuihu-organization-loyalty.md) | L1 原子卡片 + 可证伪声明 |
+| 2.5 | [卡片索引](../../knowledge-base/cards/水浒传-施耐庵/_index.md) | 书级 L1 卡片清单 |
+| 2.5 | [主题：组织与忠诚](../../knowledge-base/topics/组织与忠诚.md) | 主题共识与跨书比对 |
+| 2.5 | [待验证假设](../../knowledge-base/synthesis/待验证假设.md) | 追加水浒可证伪假设一节 |
 | 4 | [test-prompts.json](./shuihu-organization-loyalty/test-prompts.json) | 10 条压力测试（应调用 5 / 诱饵 3 / 边界 2） |
 | 5.0 | [PUBLISH_REPORT.md](./PUBLISH_REPORT.md) | 内容预检（主题🟡一般；暴力中性化；仅本地不发布） |
 | — | [source/](./source/) | 语料：120 回分回文本 + 全文 + manifest |
@@ -42,7 +42,7 @@ VERIFICATION.md（V1 跨域 / V2 预测力 / V3 独特性 → 82 通过 + 回目
 shuihu-organization-loyalty/SKILL.md（RIA++：R/I/A1/A2/E/B，🟡中性化）
         │
         ├──► shuihu-organization-loyalty/test-prompts.json（阶段 4 压测）
-        └──► 蒸馏知识库/cards/水浒传-施耐庵/card-shuihu-organization-loyalty.md
+        └──► knowledge-base/cards/水浒传-施耐庵/card-shuihu-organization-loyalty.md
                     ├──► cards/水浒传-施耐庵/_index.md
                     ├──► topics/组织与忠诚.md
                     └──► synthesis/待验证假设.md（追加一节）
@@ -67,7 +67,7 @@ PUBLISH_REPORT.md（阶段 5.0 内容预检）
 | `./shuihu-organization-loyalty/test-prompts.json` | OK |
 | `./PUBLISH_REPORT.md` | OK |
 | `./source/水浒传-施耐庵_全文.txt` | OK |
-| `../../蒸馏知识库/cards/水浒传-施耐庵/card-shuihu-organization-loyalty.md` | OK |
-| `../../蒸馏知识库/cards/水浒传-施耐庵/_index.md` | OK |
-| `../../蒸馏知识库/topics/组织与忠诚.md` | OK |
-| `../../蒸馏知识库/synthesis/待验证假设.md` | OK |
+| `../../knowledge-base/cards/水浒传-施耐庵/card-shuihu-organization-loyalty.md` | OK |
+| `../../knowledge-base/cards/水浒传-施耐庵/_index.md` | OK |
+| `../../knowledge-base/topics/组织与忠诚.md` | OK |
+| `../../knowledge-base/synthesis/待验证假设.md` | OK |

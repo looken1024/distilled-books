@@ -16,7 +16,7 @@
 | 1.5 | [VERIFICATION.md](./VERIFICATION.md) | 三重验证：86 提交 / 76 通过 / 2 拒绝 / 8 术语降级 |
 | 1.5 | [rejected/terms-downgrade.md](./rejected/terms-downgrade.md) | 8 条术语降级理由（术 / 势 / 刑名 / 二柄 / 七术 / 六微 / 亡征 / 人主） |
 | 2 | [institution-power-design/SKILL.md](./institution-power-design/SKILL.md) | RIA++ 六段：R / I / A1 / A2 / E / B；立规—核验—授权—激励—预警—纠偏迭代六步流程 |
-| 2.5 | [蒸馏知识库卡片](../../蒸馏知识库/cards/韩非子-韩非/card-institution-power-design.md) | L1 原子卡片 + 可证伪声明；`neutralized=true` |
+| 2.5 | [知识卡片](../../knowledge-base/cards/韩非子-韩非/card-institution-power-design.md) | L1 原子卡片 + 可证伪声明；`neutralized=true` |
 | 4 | [test-prompts.json](./institution-power-design/test-prompts.json) | 10 条压力测试（应调用 5 / 诱饵 3 / 边界 2） |
 | 5.0 | [PUBLISH_REPORT.md](./PUBLISH_REPORT.md) | 阶段 5.0 内容预检；仅本地不发布 |
 | — | [source/](./source/) | 语料：55 篇分篇文本 + 校订全文 + manifest |
@@ -40,7 +40,7 @@ VERIFICATION.md（V1 跨域 / V2 预测力 / V3 独特性 → 76 通过 / 2 拒�
 institution-power-design/SKILL.md（RIA++：R/I/A1/A2/E/B）
          │
          ├──► institution-power-design/test-prompts.json（阶段 4 压测：5 应调用 / 3 诱饵 / 2 边界）
-         └──► 蒸馏知识库/cards/韩非子-韩非/card-institution-power-design.md
+         └──► knowledge-base/cards/韩非子-韩非/card-institution-power-design.md
                      ├──► cards/韩非子-韩非/_index.md
                      ├──► topics/治理与关系.md（追加本书卡片）
                      ├──► topics/战略决策.md（追加本书卡片）
@@ -65,8 +65,8 @@ institution-power-design/SKILL.md（RIA++：R/I/A1/A2/E/B）
 | `./institution-power-design/test-prompts.json` | OK |
 | `./PUBLISH_REPORT.md` | OK |
 | `./source/韩非子-韩非_全文.txt` | OK |
-| `../../蒸馏知识库/cards/韩非子-韩非/card-institution-power-design.md` | OK |
-| `../../蒸馏知识库/cards/韩非子-韩非/_index.md` | OK |
-| `../../蒸馏知识库/topics/治理与关系.md` | OK |
-| `../../蒸馏知识库/topics/战略决策.md` | OK |
-| `../../蒸馏知识库/synthesis/待验证假设.md` | OK |
+| `../../knowledge-base/cards/韩非子-韩非/card-institution-power-design.md` | OK |
+| `../../knowledge-base/cards/韩非子-韩非/_index.md` | OK |
+| `../../knowledge-base/topics/治理与关系.md` | OK |
+| `../../knowledge-base/topics/战略决策.md` | OK |
+| `../../knowledge-base/synthesis/待验证假设.md` | OK |

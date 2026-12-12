@@ -1,7 +1,7 @@
 # 卡片索引 · 水浒传-施耐庵
 
 - **书 slug**：`水浒传-施耐庵`
-- **KB_ROOT（本机适配）**：`/home/ubuntu/hermes/蒸馏知识库/`
+- **KB_ROOT（本机适配）**：`/home/work/distilled-books/knowledge-base/`
   - 原技能默认 `H:/长红的工作间/蒸馏知识库/` 为 Windows 路径，本机不存在；按用户「仅本地」要求改为项目内等效路径。
 - **蒸馏日期**：2026-11-29
 - **source grade**：A（公版已校订全文，袁无涯本 120 回，930,816 字）

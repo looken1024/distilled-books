@@ -14,7 +14,7 @@
 | 1.5 | [VERIFICATION.md](./VERIFICATION.md) | 三重验证：94 通过、4 术语降级 |
 | 1.5 | [rejected/terms-downgrade.md](./rejected/terms-downgrade.md) | 4 条术语降级理由 |
 | 2 | [sanguo-strategy-decision/SKILL.md](./sanguo-strategy-decision/SKILL.md) | RIA++ 六段：R / I / A1 / A2 / E / B |
-| 2.5 | [蒸馏知识库卡片](../../蒸馏知识库/cards/三国演义-罗贯中/card-sanguo-strategy-decision.md) | L1 原子卡片 + 可证伪声明 |
+| 2.5 | [知识卡片](../../knowledge-base/cards/三国演义-罗贯中/card-sanguo-strategy-decision.md) | L1 原子卡片 + 可证伪声明 |
 | 4 | [test-prompts.json](./sanguo-strategy-decision/test-prompts.json) | 10 条压力测试（应调用/诱饵/边界） |
 | 5 | [PUBLISH_REPORT.md](./PUBLISH_REPORT.md) | 阶段 5.0 内容预检（主题🟢安全；仅本地不发布） |
 | — | [source/](./source/) | 语料：120 回分回文本 + 全文 + manifest |
@@ -38,7 +38,7 @@ VERIFICATION.md（V1 跨域 / V2 预测力 / V3 独特性 → 94 通过）
 sanguo-strategy-decision/SKILL.md（RIA++：R/I/A1/A2/E/B）
         │
         ├──► test-prompts.json（阶段 4 压测）
-        └──► 蒸馏知识库/cards/三国演义-罗贯中/card-sanguo-strategy-decision.md
+        └──► knowledge-base/cards/三国演义-罗贯中/card-sanguo-strategy-decision.md
                     └──► topics/战略决策.md + synthesis/待验证假设.md
 ```
 
@@ -59,4 +59,4 @@ sanguo-strategy-decision/SKILL.md（RIA++：R/I/A1/A2/E/B）
 | `./sanguo-strategy-decision/SKILL.md` | OK |
 | `./sanguo-strategy-decision/test-prompts.json` | OK |
 | `./source/三国演义_全文.txt` | OK |
-| `../../蒸馏知识库/cards/三国演义-罗贯中/card-sanguo-strategy-decision.md` | OK |
+| `../../knowledge-base/cards/三国演义-罗贯中/card-sanguo-strategy-decision.md` | OK |

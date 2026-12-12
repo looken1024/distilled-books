@@ -16,8 +16,8 @@
 | 1.5 | [VERIFICATION.md](./VERIFICATION.md) | 三重验证：53 通过 / 1 拒绝（第 80 章小国寡民）/ 6 降级 |
 | 1.5 | [rejected/terms-downgrade.md](./rejected/terms-downgrade.md) | 6 条术语降级 + 1 条案例拒绝 + 5 条强制剥离留痕 |
 | 2 | [reversal-strategy/SKILL.md](./reversal-strategy/SKILL.md) | RIA++ 六段：R / I / A1 / A2 / E / B；六步决策流程 |
-| 2.5 | [蒸馏知识库卡片](../../蒸馏知识库/cards/道德经-老子/card-reversal-strategy.md) | L1 原子卡片 + 可证伪声明 |
-| 2.5 | [卡片索引](../../蒸馏知识库/cards/道德经-老子/_index.md) | 本书 L1 卡片清单与跨书关系 |
+| 2.5 | [知识卡片](../../knowledge-base/cards/道德经-老子/card-reversal-strategy.md) | L1 原子卡片 + 可证伪声明 |
+| 2.5 | [卡片索引](../../knowledge-base/cards/道德经-老子/_index.md) | 本书 L1 卡片清单与跨书关系 |
 | 4 | [test-prompts.json](./reversal-strategy/test-prompts.json) | 10 条压力测试（应调用 5 / 诱饵 3 / 边界 2） |
 | 5.0 | [PUBLISH_REPORT.md](./PUBLISH_REPORT.md) | 阶段 5.0 内容预检；仅本地不发布 |
 | — | [source/](./source/) | 语料：八十一章分章文本 + 校订全文 + manifest |
@@ -41,7 +41,7 @@ VERIFICATION.md（V1 跨域 / V2 预测力 / V3 独特性 → 53 通过 / 1 拒�
 reversal-strategy/SKILL.md（RIA++：R/I/A1/A2/E/B）
         │
         ├──► reversal-strategy/test-prompts.json（阶段 4 压测：5 应调用 / 3 诱饵 / 2 边界）
-        └──► 蒸馏知识库/cards/道德经-老子/card-reversal-strategy.md
+        └──► knowledge-base/cards/道德经-老子/card-reversal-strategy.md
                     └──► cards/道德经-老子/_index.md
 ```
 
@@ -63,5 +63,5 @@ reversal-strategy/SKILL.md（RIA++：R/I/A1/A2/E/B）
 | `./reversal-strategy/test-prompts.json` | OK |
 | `./PUBLISH_REPORT.md` | OK |
 | `./source/道德经-老子_全文.txt` | OK |
-| `../../蒸馏知识库/cards/道德经-老子/card-reversal-strategy.md` | OK |
-| `../../蒸馏知识库/cards/道德经-老子/_index.md` | OK |
+| `../../knowledge-base/cards/道德经-老子/card-reversal-strategy.md` | OK |
+| `../../knowledge-base/cards/道德经-老子/_index.md` | OK |

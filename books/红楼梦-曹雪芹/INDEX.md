@@ -15,10 +15,10 @@
 | 1.5 | [VERIFICATION.md](./VERIFICATION.md) | 三重验证：95 通过、3 术语降级、回目校正 0 处 |
 | 1.5 | [rejected/terms-downgrade.md](./rejected/terms-downgrade.md) | 3 条术语降级理由（缘分 / 大观园 / 判词） |
 | 2 | [hongloumeng-governance-relations/SKILL.md](./hongloumeng-governance-relations/SKILL.md) | RIA++ 六段：R / I / A1 / A2 / E / B |
-| 2.5 | [蒸馏知识库卡片](../../蒸馏知识库/cards/红楼梦-曹雪芹/card-hongloumeng-governance-relations.md) | L1 原子卡片 + 可证伪声明 |
-| 2.5 | [卡片索引](../../蒸馏知识库/cards/红楼梦-曹雪芹/_index.md) | 书 slug 下的 L1 清单与 L3 跨书待综合项 |
-| 2.5 | [主题：治理与关系](../../蒸馏知识库/topics/治理与关系.md) | 主题挂接 + 主题内共识 + 待跨书比对 |
-| 2.5 | [跨书待验证假设](../../蒸馏知识库/synthesis/待验证假设.md) | 追加红楼梦假设，保留三国/西游/水浒原节 |
+| 2.5 | [知识卡片](../../knowledge-base/cards/红楼梦-曹雪芹/card-hongloumeng-governance-relations.md) | L1 原子卡片 + 可证伪声明 |
+| 2.5 | [卡片索引](../../knowledge-base/cards/红楼梦-曹雪芹/_index.md) | 书 slug 下的 L1 清单与 L3 跨书待综合项 |
+| 2.5 | [主题：治理与关系](../../knowledge-base/topics/治理与关系.md) | 主题挂接 + 主题内共识 + 待跨书比对 |
+| 2.5 | [跨书待验证假设](../../knowledge-base/synthesis/待验证假设.md) | 追加红楼梦假设，保留三国/西游/水浒原节 |
 | 4 | [test-prompts.json](./hongloumeng-governance-relations/test-prompts.json) | 10 条压力测试（应调用 5 / 诱饵 3 / 边界 2） |
 | 5.0 | [PUBLISH_REPORT.md](./PUBLISH_REPORT.md) | 阶段 5.0 内容预检（主题🟡一般；版本与情感内容适配；仅本地不发布） |
 | — | [source/](./source/) | 语料：120 回分回文本 + 全文 + manifest |
@@ -42,7 +42,7 @@ VERIFICATION.md（V1 跨域 / V2 预测力 / V3 独特性 → 95 通过，回目
 hongloumeng-governance-relations/SKILL.md（RIA++：R/I/A1/A2/E/B）
         │
         ├──► test-prompts.json（阶段 4 压测：5/3/2）
-        └──► 蒸馏知识库/cards/红楼梦-曹雪芹/card-hongloumeng-governance-relations.md
+        └──► knowledge-base/cards/红楼梦-曹雪芹/card-hongloumeng-governance-relations.md
                 ├──► cards/红楼梦-曹雪芹/_index.md
                 ├──► topics/治理与关系.md
                 └──► synthesis/待验证假设.md（与三国/西游/水浒并列）
@@ -67,7 +67,7 @@ hongloumeng-governance-relations/SKILL.md（RIA++：R/I/A1/A2/E/B）
 | `./PUBLISH_REPORT.md` | OK |
 | `./source/红楼梦-曹雪芹_全文.txt` | OK |
 | `./source/` | OK |
-| `../../蒸馏知识库/cards/红楼梦-曹雪芹/card-hongloumeng-governance-relations.md` | OK |
-| `../../蒸馏知识库/cards/红楼梦-曹雪芹/_index.md` | OK |
-| `../../蒸馏知识库/topics/治理与关系.md` | OK |
-| `../../蒸馏知识库/synthesis/待验证假设.md` | OK |
+| `../../knowledge-base/cards/红楼梦-曹雪芹/card-hongloumeng-governance-relations.md` | OK |
+| `../../knowledge-base/cards/红楼梦-曹雪芹/_index.md` | OK |
+| `../../knowledge-base/topics/治理与关系.md` | OK |
+| `../../knowledge-base/synthesis/待验证假设.md` | OK |

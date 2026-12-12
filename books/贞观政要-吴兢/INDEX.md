@@ -16,7 +16,7 @@
 | 1.5 | [VERIFICATION.md](./VERIFICATION.md) | 三重验证：79 通过、0 拒绝、5 术语降级 |
 | 1.5 | [rejected/terms-downgrade.md](./rejected/terms-downgrade.md) | 5 条术语降级理由（治世标签 / 权力称谓 / 历史人物 / 兴亡灾祥 / 宗室继承） |
 | 2 | [governance-feedback/SKILL.md](./governance-feedback/SKILL.md) | RIA++ 六段：R / I / A1 / A2 / E / B；六步纠偏流程 |
-| 2.5 | [蒸馏知识库卡片](../../蒸馏知识库/cards/贞观政要-吴兢/card-governance-feedback.md) | L1 原子卡片 + 可证伪声明；`neutralized=true` |
+| 2.5 | [知识卡片](../../knowledge-base/cards/贞观政要-吴兢/card-governance-feedback.md) | L1 原子卡片 + 可证伪声明；`neutralized=true` |
 | 4 | [test-prompts.json](./governance-feedback/test-prompts.json) | 10 条压力测试（应调用 5 / 诱饵 3 / 边界 2） |
 | 5.0 | [PUBLISH_REPORT.md](./PUBLISH_REPORT.md) | 阶段 5.0 内容预检；仅本地不发布 |
 | — | [source/](./source/) | 语料：40 篇分篇文本 + 校订全文 + manifest |
@@ -40,7 +40,7 @@ VERIFICATION.md（V1 跨域 / V2 预测力 / V3 独特性 → 79 通过 / 0 拒�
 governance-feedback/SKILL.md（RIA++：R/I/A1/A2/E/B）
         │
         ├──► governance-feedback/test-prompts.json（阶段 4 压测：5 应调用 / 3 诱饵 / 2 边界）
-        └──► 蒸馏知识库/cards/贞观政要-吴兢/card-governance-feedback.md
+        └──► knowledge-base/cards/贞观政要-吴兢/card-governance-feedback.md
                     ├──► cards/贞观政要-吴兢/_index.md
                     ├──► topics/治理与关系.md（共享主题索引，本任务未改动）
                     └──► synthesis/待验证假设.md（共享假设库，本任务未改动）
@@ -64,7 +64,7 @@ governance-feedback/SKILL.md（RIA++：R/I/A1/A2/E/B）
 | `./governance-feedback/test-prompts.json` | OK |
 | `./PUBLISH_REPORT.md` | OK |
 | `./source/贞观政要-吴兢_全文.txt` | OK |
-| `../../蒸馏知识库/cards/贞观政要-吴兢/card-governance-feedback.md` | OK |
-| `../../蒸馏知识库/cards/贞观政要-吴兢/_index.md` | OK |
-| `../../蒸馏知识库/topics/治理与关系.md` | OK（共享文件，本任务未改动） |
-| `../../蒸馏知识库/synthesis/待验证假设.md` | OK（共享文件，本任务未改动） |
+| `../../knowledge-base/cards/贞观政要-吴兢/card-governance-feedback.md` | OK |
+| `../../knowledge-base/cards/贞观政要-吴兢/_index.md` | OK |
+| `../../knowledge-base/topics/治理与关系.md` | OK（共享文件，本任务未改动） |
+| `../../knowledge-base/synthesis/待验证假设.md` | OK（共享文件，本任务未改动） |

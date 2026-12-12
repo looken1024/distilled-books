@@ -16,7 +16,7 @@
 | 1.5 | [VERIFICATION.md](./VERIFICATION.md) | 三重验证：61 通过、2 拒绝、6 术语降级（另相术命定术语预筛降级） |
 | 1.5 | [rejected/terms-downgrade.md](./rejected/terms-downgrade.md) | 2 条拒绝理由 + 14 项相术/命定/品第术语预筛降级留痕 |
 | 2 | [talent-assessment/SKILL.md](./talent-assessment/SKILL.md) | RIA++ 六段：R / I / A1 / A2 / E / B；六步识人评估流程 |
-| 2.5 | [蒸馏知识库卡片](../../蒸馏知识库/cards/人物志-刘邵/card-talent-assessment.md) | L1 原子卡片 + 可证伪声明（confidence 0.82 / neutralized） |
+| 2.5 | [知识卡片](../../knowledge-base/cards/人物志-刘邵/card-talent-assessment.md) | L1 原子卡片 + 可证伪声明（confidence 0.82 / neutralized） |
 | 4 | [test-prompts.json](./talent-assessment/test-prompts.json) | 10 条压力测试（应调用 5 / 诱饵 3 / 边界 2） |
 | 5.0 | [PUBLISH_REPORT.md](./PUBLISH_REPORT.md) | 阶段 5.0 内容预检；仅本地不发布 |
 | — | [source/人物志-刘邵_全文.txt](./source/人物志-刘邵_全文.txt) | 语料：守山阁丛书本公版全文（约 1.39 万字）+ 分篇文本 + manifest |
@@ -40,7 +40,7 @@ VERIFICATION.md（V1 跨域 / V2 预测力 / V3 独特性+合规 → 61 通过�
 talent-assessment/SKILL.md（RIA++：R/I/A1/A2/E/B）
         │
         ├──► talent-assessment/test-prompts.json（阶段 4 压测：5 应调用 / 3 诱饵 / 2 边界）
-        └──► 蒸馏知识库/cards/人物志-刘邵/card-talent-assessment.md
+        └──► knowledge-base/cards/人物志-刘邵/card-talent-assessment.md
                     ├──► cards/人物志-刘邵/_index.md
                     ├──► topics/组织与忠诚.md（关联主题，本任务不改写）
                     └──► topics/治理与关系.md（关联主题，本任务不改写）
@@ -48,7 +48,7 @@ talent-assessment/SKILL.md（RIA++：R/I/A1/A2/E/B）
 
 ## 跨链校验
 
-校验时间：2026-11-29。所有相对链接均指向存在的文件；语料链接按约定使用 `./source/人物志-刘邵_全文.txt`，卡片链接按约定使用 `../../蒸馏知识库/cards/人物志-刘邵/card-talent-assessment.md`。
+校验时间：2026-11-29。所有相对链接均指向存在的文件；语料链接按约定使用 `./source/人物志-刘邵_全文.txt`，卡片链接按约定使用 `../../knowledge-base/cards/人物志-刘邵/card-talent-assessment.md`。
 
 | 链接 | 状态 |
 |------|------|
@@ -64,7 +64,7 @@ talent-assessment/SKILL.md（RIA++：R/I/A1/A2/E/B）
 | `./talent-assessment/test-prompts.json` | OK |
 | `./PUBLISH_REPORT.md` | OK |
 | `./source/人物志-刘邵_全文.txt` | OK |
-| `../../蒸馏知识库/cards/人物志-刘邵/card-talent-assessment.md` | OK |
-| `../../蒸馏知识库/cards/人物志-刘邵/_index.md` | OK |
-| `../../蒸馏知识库/topics/组织与忠诚.md` | OK |
-| `../../蒸馏知识库/topics/治理与关系.md` | OK |
+| `../../knowledge-base/cards/人物志-刘邵/card-talent-assessment.md` | OK |
+| `../../knowledge-base/cards/人物志-刘邵/_index.md` | OK |
+| `../../knowledge-base/topics/组织与忠诚.md` | OK |
+| `../../knowledge-base/topics/治理与关系.md` | OK |

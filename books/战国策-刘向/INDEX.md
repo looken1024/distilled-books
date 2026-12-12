@@ -16,7 +16,7 @@
 | 1.5 | [VERIFICATION.md](./VERIFICATION.md) | 三重验证：69 通过、2 拒绝、6 降级（共提交 77） |
 | 1.5 | [rejected/terms-downgrade.md](./rejected/terms-downgrade.md) | 6 条术语降级 + 2 条非术语级拒绝理由 |
 | 2 | [persuasion-negotiation/SKILL.md](./persuasion-negotiation/SKILL.md) | RIA++ 六段：R / I / A1 / A2 / E / B；六步沟通谈判流程 |
-| 2.5 | [蒸馏知识库卡片](../../蒸馏知识库/cards/战国策-刘向/card-persuasion-negotiation.md) | L1 原子卡片 + 可证伪声明 |
+| 2.5 | [知识卡片](../../knowledge-base/cards/战国策-刘向/card-persuasion-negotiation.md) | L1 原子卡片 + 可证伪声明 |
 | 4 | [test-prompts.json](./persuasion-negotiation/test-prompts.json) | 10 条压力测试（应调用 5 / 诱饵 3 / 边界 2） |
 | 5.0 | [PUBLISH_REPORT.md](./PUBLISH_REPORT.md) | 阶段 5.0 内容预检；仅本地不发布 |
 | — | [source/](./source/) | 语料：147 节分节文本 + 公版全文 + manifest |
@@ -40,7 +40,7 @@ VERIFICATION.md（V1 语义 / V2 归因 / V3 整合 → 69 通过 / 2 拒绝 / 6
 persuasion-negotiation/SKILL.md（RIA++：R/I/A1/A2/E/B）
         │
         ├──► test-prompts.json（阶段 4 压测：5 应调用 / 3 诱饵 / 2 边界）
-        └──► 蒸馏知识库/cards/战国策-刘向/card-persuasion-negotiation.md
+        └──► knowledge-base/cards/战国策-刘向/card-persuasion-negotiation.md
                     ├──► cards/战国策-刘向/_index.md（主题归属：战略决策 / 沟通谈判）
                     ├──► topics/战略决策.md（共享文件，本次仅作存在性校验，未写入）
                     └──► synthesis/待验证假设.md（共享文件，本次仅作存在性校验，未写入）
@@ -64,7 +64,7 @@ persuasion-negotiation/SKILL.md（RIA++：R/I/A1/A2/E/B）
 | `./persuasion-negotiation/test-prompts.json` | OK |
 | `./PUBLISH_REPORT.md` | OK |
 | `./source/战国策-刘向_全文.txt` | OK |
-| `../../蒸馏知识库/cards/战国策-刘向/card-persuasion-negotiation.md` | OK |
-| `../../蒸馏知识库/cards/战国策-刘向/_index.md` | OK |
-| `../../蒸馏知识库/topics/战略决策.md` | OK |
-| `../../蒸馏知识库/synthesis/待验证假设.md` | OK |
+| `../../knowledge-base/cards/战国策-刘向/card-persuasion-negotiation.md` | OK |
+| `../../knowledge-base/cards/战国策-刘向/_index.md` | OK |
+| `../../knowledge-base/topics/战略决策.md` | OK |
+| `../../knowledge-base/synthesis/待验证假设.md` | OK |

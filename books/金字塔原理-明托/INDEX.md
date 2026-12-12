@@ -61,7 +61,7 @@ pyramid-structure-communication/SKILL.md（RIA++：R/I/A1/A2/E/B）
 
 ## 跨链校验
 
-校验时间：2026-12-12。所有相对链接均指向存在的文件。本 INDEX 使用项目内实际目录 `knowledge-base/`（部分旧书 INDEX 沿用旧名 `蒸馏知识库/`，本书不沿用该失效链接）。
+校验时间：2026-12-12。所有相对链接均指向存在的文件。本 INDEX 使用项目内实际目录 `knowledge-base/`（旧书 INDEX 的历史失效链接已统一修正为 `knowledge-base/`）。
 
 | 链接 | 状态 |
 |------|------|

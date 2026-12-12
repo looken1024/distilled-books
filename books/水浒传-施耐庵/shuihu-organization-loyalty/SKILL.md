@@ -181,4 +181,4 @@ triggers:
 - 候选池（可追溯原文与反例）：`../candidates/frameworks.md`、`principles.md`、`cases.md`、`counterexamples.md`、`terms.md`
 - 内容预检：`../PUBLISH_REPORT.md`
 - 本地语料：`../source/水浒传-施耐庵_全文.txt`、`../source/chapters/ch001.txt`–`ch120.txt`
-- 知识卡片：`../../蒸馏知识库/cards/水浒传-施耐庵/card-shuihu-organization-loyalty.md`
+- 知识卡片：`../../knowledge-base/cards/水浒传-施耐庵/card-shuihu-organization-loyalty.md`

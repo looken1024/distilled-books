@@ -16,7 +16,7 @@
 | 1.5 | [VERIFICATION.md](./VERIFICATION.md) | 三重验证：52 通过、3 拒绝（含军事行动）、30 降级 |
 | 1.5 | [rejected/terms-downgrade.md](./rejected/terms-downgrade.md) | 30 条降级理由（持久战语境 / 阶段标签 / 决战与动员术语等） |
 | 2 | [protracted-strategy-decision/SKILL.md](./protracted-strategy-decision/SKILL.md) | RIA++ 六段：R / I / A1 / A2 / E / B；六步决策流程 |
-| 2.5 | [蒸馏知识库卡片](../../蒸馏知识库/cards/论持久战-毛泽东/card-protracted-strategy-decision.md) | L1 原子卡片 + 可证伪声明 |
+| 2.5 | [知识卡片](../../knowledge-base/cards/论持久战-毛泽东/card-protracted-strategy-decision.md) | L1 原子卡片 + 可证伪声明 |
 | 4 | [test-prompts.json](./protracted-strategy-decision/test-prompts.json) | 10 条压力测试（应调用 5 / 诱饵 3 / 边界 2，边界含政治立场与军事行动拒绝） |
 | 5.0 | [PUBLISH_REPORT.md](./PUBLISH_REPORT.md) | 阶段 5.0 内容预检；仅本地不发布 |
 | — | [source/](./source/) | 语料：21 节分节文本 + 全文 + manifest + 提取脚本 |
@@ -40,7 +40,7 @@ VERIFICATION.md（V1/V2/V3 → 52 通过、3 拒绝、30 降级）
 protracted-strategy-decision/SKILL.md（RIA++：R/I/A1/A2/E/B）
         │
         ├──► test-prompts.json（5 应调用 / 3 诱饵 / 2 边界）
-        └──► 蒸馏知识库/cards/论持久战-毛泽东/card-protracted-strategy-decision.md
+        └──► knowledge-base/cards/论持久战-毛泽东/card-protracted-strategy-decision.md
                     ├──► cards/论持久战-毛泽东/_index.md
                     ├──► topics/战略决策.md（追加本书卡片）
                     └──► synthesis/待验证假设.md（追加本书假设）
@@ -66,7 +66,7 @@ protracted-strategy-decision/SKILL.md（RIA++：R/I/A1/A2/E/B）
 | `./source/论持久战-毛泽东_全文.txt` | OK |
 | `./source/manifest.json` | OK |
 | `./source/extract_protracted.py` | OK |
-| `../../蒸馏知识库/cards/论持久战-毛泽东/card-protracted-strategy-decision.md` | OK |
-| `../../蒸馏知识库/cards/论持久战-毛泽东/_index.md` | OK |
-| `../../蒸馏知识库/topics/战略决策.md` | OK |
-| `../../蒸馏知识库/synthesis/待验证假设.md` | OK |
+| `../../knowledge-base/cards/论持久战-毛泽东/card-protracted-strategy-decision.md` | OK |
+| `../../knowledge-base/cards/论持久战-毛泽东/_index.md` | OK |
+| `../../knowledge-base/topics/战略决策.md` | OK |
+| `../../knowledge-base/synthesis/待验证假设.md` | OK |

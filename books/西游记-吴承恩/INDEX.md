@@ -14,7 +14,7 @@
 | 1.5 | [VERIFICATION.md](./VERIFICATION.md) | 三重验证：65 通过、4 术语降级 |
 | 1.5 | [rejected/terms-downgrade.md](./rejected/terms-downgrade.md) | 4 条术语降级理由 |
 | 2 | [xiyouji-quest-execution/SKILL.md](./xiyouji-quest-execution/SKILL.md) | RIA++ 六段：R / I / A1 / A2 / E / B |
-| 2.5 | [蒸馏知识库卡片](../../蒸馏知识库/cards/西游记-吴承恩/card-xiyouji-quest-execution.md) | L1 原子卡片 + 可证伪声明 |
+| 2.5 | [知识卡片](../../knowledge-base/cards/西游记-吴承恩/card-xiyouji-quest-execution.md) | L1 原子卡片 + 可证伪声明 |
 | 4 | [test-prompts.json](./xiyouji-quest-execution/test-prompts.json) | 10 条压力测试（应调用 5 / 诱饵 3 / 边界 2） |
 | 5 | [PUBLISH_REPORT.md](./PUBLISH_REPORT.md) | 阶段 5.0 内容预检（神魔/宗教/暴力适配；仅本地不发布） |
 | — | [source/](./source/) | 语料：100 回分回文本 + 全文 + manifest |
@@ -38,7 +38,7 @@ VERIFICATION.md（V1 跨域 / V2 预测力 / V3 独特性 → 65 通过）
 xiyouji-quest-execution/SKILL.md（RIA++：R/I/A1/A2/E/B）
         │
         ├──► test-prompts.json（阶段 4 压测）
-        └──► 蒸馏知识库/cards/西游记-吴承恩/card-xiyouji-quest-execution.md
+        └──► knowledge-base/cards/西游记-吴承恩/card-xiyouji-quest-execution.md
                     └──► topics/目标执行.md + synthesis/待验证假设.md
 ```
 
@@ -60,4 +60,4 @@ xiyouji-quest-execution/SKILL.md（RIA++：R/I/A1/A2/E/B）
 | `./xiyouji-quest-execution/test-prompts.json` | OK |
 | `./PUBLISH_REPORT.md` | OK |
 | `./source/西游记-吴承恩_全文.txt` | OK |
-| `../../蒸馏知识库/cards/西游记-吴承恩/card-xiyouji-quest-execution.md` | OK |
+| `../../knowledge-base/cards/西游记-吴承恩/card-xiyouji-quest-execution.md` | OK |
