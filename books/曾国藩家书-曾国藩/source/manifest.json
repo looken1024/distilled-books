@@ -1,0 +1,23 @@
+[
+  {
+    "chapter": 1,
+    "title": "卷一（1840——1852）",
+    "url": "https://zengguofan.5000yan.com/",
+    "chars": 60313,
+    "file": "chapters/ch001.txt"
+  },
+  {
+    "chapter": 2,
+    "title": "卷二（1853——1866）",
+    "url": "https://zengguofan.5000yan.com/",
+    "chars": 38348,
+    "file": "chapters/ch002.txt"
+  },
+  {
+    "chapter": 3,
+    "title": "卷三（1867——1872）",
+    "url": "https://zengguofan.5000yan.com/",
+    "chars": 1513,
+    "file": "chapters/ch003.txt"
+  }
+]
