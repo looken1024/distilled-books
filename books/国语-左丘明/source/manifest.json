@@ -1,0 +1,149 @@
+[
+  {
+    "chapter": 1,
+    "title": "卷一 周语上",
+    "url": "https://guoyu.5000yan.com/",
+    "chars": 4211,
+    "file": "chapters/ch001.txt"
+  },
+  {
+    "chapter": 2,
+    "title": "卷二 周语中",
+    "url": "https://guoyu.5000yan.com/",
+    "chars": 4214,
+    "file": "chapters/ch002.txt"
+  },
+  {
+    "chapter": 3,
+    "title": "卷三 周语下",
+    "url": "https://guoyu.5000yan.com/",
+    "chars": 3835,
+    "file": "chapters/ch003.txt"
+  },
+  {
+    "chapter": 4,
+    "title": "卷四 鲁语上",
+    "url": "https://guoyu.5000yan.com/",
+    "chars": 2917,
+    "file": "chapters/ch004.txt"
+  },
+  {
+    "chapter": 5,
+    "title": "卷五 鲁语下",
+    "url": "https://guoyu.5000yan.com/",
+    "chars": 4227,
+    "file": "chapters/ch005.txt"
+  },
+  {
+    "chapter": 6,
+    "title": "卷六 齐语",
+    "url": "https://guoyu.5000yan.com/",
+    "chars": 4185,
+    "file": "chapters/ch006.txt"
+  },
+  {
+    "chapter": 7,
+    "title": "卷七 晋语一",
+    "url": "https://guoyu.5000yan.com/",
+    "chars": 4849,
+    "file": "chapters/ch007.txt"
+  },
+  {
+    "chapter": 8,
+    "title": "卷八 晋语二",
+    "url": "https://guoyu.5000yan.com/",
+    "chars": 4783,
+    "file": "chapters/ch008.txt"
+  },
+  {
+    "chapter": 9,
+    "title": "卷九 晋语三",
+    "url": "https://guoyu.5000yan.com/",
+    "chars": 3592,
+    "file": "chapters/ch009.txt"
+  },
+  {
+    "chapter": 10,
+    "title": "卷十 晋语四",
+    "url": "https://guoyu.5000yan.com/",
+    "chars": 5512,
+    "file": "chapters/ch010.txt"
+  },
+  {
+    "chapter": 11,
+    "title": "卷十一 晋语五",
+    "url": "https://guoyu.5000yan.com/",
+    "chars": 1999,
+    "file": "chapters/ch011.txt"
+  },
+  {
+    "chapter": 12,
+    "title": "卷十二 晋语六",
+    "url": "https://guoyu.5000yan.com/",
+    "chars": 2004,
+    "file": "chapters/ch012.txt"
+  },
+  {
+    "chapter": 13,
+    "title": "卷十三 晋语七",
+    "url": "https://guoyu.5000yan.com/",
+    "chars": 2210,
+    "file": "chapters/ch013.txt"
+  },
+  {
+    "chapter": 14,
+    "title": "卷十四 晋语八",
+    "url": "https://guoyu.5000yan.com/",
+    "chars": 4033,
+    "file": "chapters/ch014.txt"
+  },
+  {
+    "chapter": 15,
+    "title": "卷十五 晋语九",
+    "url": "https://guoyu.5000yan.com/",
+    "chars": 3544,
+    "file": "chapters/ch015.txt"
+  },
+  {
+    "chapter": 16,
+    "title": "卷十六 郑语",
+    "url": "https://guoyu.5000yan.com/",
+    "chars": 2140,
+    "file": "chapters/ch016.txt"
+  },
+  {
+    "chapter": 17,
+    "title": "卷十七 楚语上",
+    "url": "https://guoyu.5000yan.com/",
+    "chars": 2738,
+    "file": "chapters/ch017.txt"
+  },
+  {
+    "chapter": 18,
+    "title": "卷十八 楚语下",
+    "url": "https://guoyu.5000yan.com/",
+    "chars": 2136,
+    "file": "chapters/ch018.txt"
+  },
+  {
+    "chapter": 19,
+    "title": "卷十九 吴语",
+    "url": "https://guoyu.5000yan.com/",
+    "chars": 2316,
+    "file": "chapters/ch019.txt"
+  },
+  {
+    "chapter": 20,
+    "title": "卷二十 越语上",
+    "url": "https://guoyu.5000yan.com/",
+    "chars": 1566,
+    "file": "chapters/ch020.txt"
+  },
+  {
+    "chapter": 21,
+    "title": "卷二十一 越语下",
+    "url": "https://guoyu.5000yan.com/",
+    "chars": 2545,
+    "file": "chapters/ch021.txt"
+  }
+]
