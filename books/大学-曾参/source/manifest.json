@@ -1,0 +1,44 @@
+[
+  {
+    "chapter": 1,
+    "title": "第一章",
+    "url": "https://daxue.5000yan.com/",
+    "chars": 281,
+    "file": "chapters/ch001.txt"
+  },
+  {
+    "chapter": 2,
+    "title": "第二章",
+    "url": "https://daxue.5000yan.com/",
+    "chars": 595,
+    "file": "chapters/ch002.txt"
+  },
+  {
+    "chapter": 3,
+    "title": "第三章",
+    "url": "https://daxue.5000yan.com/",
+    "chars": 98,
+    "file": "chapters/ch003.txt"
+  },
+  {
+    "chapter": 4,
+    "title": "第四章",
+    "url": "https://daxue.5000yan.com/",
+    "chars": 123,
+    "file": "chapters/ch004.txt"
+  },
+  {
+    "chapter": 5,
+    "title": "第五章",
+    "url": "https://daxue.5000yan.com/",
+    "chars": 361,
+    "file": "chapters/ch005.txt"
+  },
+  {
+    "chapter": 6,
+    "title": "第六章",
+    "url": "https://daxue.5000yan.com/",
+    "chars": 882,
+    "file": "chapters/ch006.txt"
+  }
+]
