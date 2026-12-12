@@ -1,0 +1,324 @@
+[
+  {
+    "chapter": 1,
+    "title": "亲士",
+    "url": "https://mozi.5000yan.com/qinshi/",
+    "chars": 762,
+    "file": "chapters/ch001.txt"
+  },
+  {
+    "chapter": 2,
+    "title": "修身",
+    "url": "https://mozi.5000yan.com/xiushen/",
+    "chars": 573,
+    "file": "chapters/ch002.txt"
+  },
+  {
+    "chapter": 3,
+    "title": "所染",
+    "url": "https://mozi.5000yan.com/suoran/",
+    "chars": 659,
+    "file": "chapters/ch003.txt"
+  },
+  {
+    "chapter": 4,
+    "title": "法仪",
+    "url": "https://mozi.5000yan.com/fayi/",
+    "chars": 819,
+    "file": "chapters/ch004.txt"
+  },
+  {
+    "chapter": 5,
+    "title": "七患",
+    "url": "https://mozi.5000yan.com/qihuan/",
+    "chars": 1065,
+    "file": "chapters/ch005.txt"
+  },
+  {
+    "chapter": 6,
+    "title": "辞过",
+    "url": "https://mozi.5000yan.com/ciguo/",
+    "chars": 1495,
+    "file": "chapters/ch006.txt"
+  },
+  {
+    "chapter": 7,
+    "title": "三辩",
+    "url": "https://mozi.5000yan.com/sanbian/",
+    "chars": 413,
+    "file": "chapters/ch007.txt"
+  },
+  {
+    "chapter": 8,
+    "title": "尚贤（上）",
+    "url": "https://mozi.5000yan.com/shangxian-shang/",
+    "chars": 996,
+    "file": "chapters/ch008.txt"
+  },
+  {
+    "chapter": 9,
+    "title": "尚贤（中）",
+    "url": "https://mozi.5000yan.com/shangxian-zhong/",
+    "chars": 2843,
+    "file": "chapters/ch009.txt"
+  },
+  {
+    "chapter": 10,
+    "title": "尚贤（下）",
+    "url": "https://mozi.5000yan.com/shangxian-xia/",
+    "chars": 1811,
+    "file": "chapters/ch010.txt"
+  },
+  {
+    "chapter": 11,
+    "title": "尚同（上）",
+    "url": "https://mozi.5000yan.com/shangtong-shang/",
+    "chars": 970,
+    "file": "chapters/ch011.txt"
+  },
+  {
+    "chapter": 12,
+    "title": "尚同（中）",
+    "url": "https://mozi.5000yan.com/shangtong-zhong/",
+    "chars": 2869,
+    "file": "chapters/ch012.txt"
+  },
+  {
+    "chapter": 13,
+    "title": "尚同（下）",
+    "url": "https://mozi.5000yan.com/shangtong-xia/",
+    "chars": 2217,
+    "file": "chapters/ch013.txt"
+  },
+  {
+    "chapter": 14,
+    "title": "兼爱（上）",
+    "url": "https://mozi.5000yan.com/jianai-shang/",
+    "chars": 723,
+    "file": "chapters/ch014.txt"
+  },
+  {
+    "chapter": 15,
+    "title": "兼爱（中）",
+    "url": "https://mozi.5000yan.com/jianai-zhong/",
+    "chars": 1609,
+    "file": "chapters/ch015.txt"
+  },
+  {
+    "chapter": 16,
+    "title": "兼爱（下）",
+    "url": "https://mozi.5000yan.com/jianai-xia/",
+    "chars": 3338,
+    "file": "chapters/ch016.txt"
+  },
+  {
+    "chapter": 17,
+    "title": "非攻（上）",
+    "url": "https://mozi.5000yan.com/feigong-shang/",
+    "chars": 525,
+    "file": "chapters/ch017.txt"
+  },
+  {
+    "chapter": 18,
+    "title": "非攻（中）",
+    "url": "https://mozi.5000yan.com/feigong-zhong/",
+    "chars": 1580,
+    "file": "chapters/ch018.txt"
+  },
+  {
+    "chapter": 19,
+    "title": "非攻（下）",
+    "url": "https://mozi.5000yan.com/feigong-xia/",
+    "chars": 2793,
+    "file": "chapters/ch019.txt"
+  },
+  {
+    "chapter": 20,
+    "title": "节用（上）",
+    "url": "https://mozi.5000yan.com/jieyong-shang/",
+    "chars": 727,
+    "file": "chapters/ch020.txt"
+  },
+  {
+    "chapter": 21,
+    "title": "节用（中）",
+    "url": "https://mozi.5000yan.com/jieyong-zhong/",
+    "chars": 730,
+    "file": "chapters/ch021.txt"
+  },
+  {
+    "chapter": 22,
+    "title": "节葬（下）",
+    "url": "https://mozi.5000yan.com/jiezang-xia/",
+    "chars": 3294,
+    "file": "chapters/ch022.txt"
+  },
+  {
+    "chapter": 23,
+    "title": "天志（上）",
+    "url": "https://mozi.5000yan.com/tianzhi-shang/",
+    "chars": 1686,
+    "file": "chapters/ch023.txt"
+  },
+  {
+    "chapter": 24,
+    "title": "天志（中）",
+    "url": "https://mozi.5000yan.com/tianzhi-zhong/",
+    "chars": 2818,
+    "file": "chapters/ch024.txt"
+  },
+  {
+    "chapter": 25,
+    "title": "天志（下）",
+    "url": "https://mozi.5000yan.com/tianzhi-xia/",
+    "chars": 2806,
+    "file": "chapters/ch025.txt"
+  },
+  {
+    "chapter": 26,
+    "title": "明鬼",
+    "url": "https://mozi.5000yan.com/minggui/",
+    "chars": 4209,
+    "file": "chapters/ch026.txt"
+  },
+  {
+    "chapter": 27,
+    "title": "非乐（上）",
+    "url": "https://mozi.5000yan.com/feile-shang/",
+    "chars": 1938,
+    "file": "chapters/ch027.txt"
+  },
+  {
+    "chapter": 28,
+    "title": "非命（上）",
+    "url": "https://mozi.5000yan.com/feiming-shang/",
+    "chars": 1856,
+    "file": "chapters/ch028.txt"
+  },
+  {
+    "chapter": 29,
+    "title": "非命（中）",
+    "url": "https://mozi.5000yan.com/feiming-zhong/",
+    "chars": 1219,
+    "file": "chapters/ch029.txt"
+  },
+  {
+    "chapter": 30,
+    "title": "非命（下）",
+    "url": "https://mozi.5000yan.com/feiming-xia/",
+    "chars": 1781,
+    "file": "chapters/ch030.txt"
+  },
+  {
+    "chapter": 31,
+    "title": "非儒（下）",
+    "url": "https://mozi.5000yan.com/feiru-xia/",
+    "chars": 2472,
+    "file": "chapters/ch031.txt"
+  },
+  {
+    "chapter": 32,
+    "title": "大取",
+    "url": "https://mozi.5000yan.com/daqu/",
+    "chars": 2202,
+    "file": "chapters/ch032.txt"
+  },
+  {
+    "chapter": 33,
+    "title": "小取",
+    "url": "https://mozi.5000yan.com/xiaoqu/",
+    "chars": 1176,
+    "file": "chapters/ch033.txt"
+  },
+  {
+    "chapter": 34,
+    "title": "耕柱",
+    "url": "https://mozi.5000yan.com/gengzhu/",
+    "chars": 3010,
+    "file": "chapters/ch034.txt"
+  },
+  {
+    "chapter": 35,
+    "title": "贵义",
+    "url": "https://mozi.5000yan.com/guiyi/",
+    "chars": 2146,
+    "file": "chapters/ch035.txt"
+  },
+  {
+    "chapter": 36,
+    "title": "公孟",
+    "url": "https://mozi.5000yan.com/gongmeng/",
+    "chars": 3407,
+    "file": "chapters/ch036.txt"
+  },
+  {
+    "chapter": 37,
+    "title": "鲁问",
+    "url": "https://mozi.5000yan.com/luwen/",
+    "chars": 3811,
+    "file": "chapters/ch037.txt"
+  },
+  {
+    "chapter": 38,
+    "title": "公输",
+    "url": "https://mozi.5000yan.com/gongshu/",
+    "chars": 779,
+    "file": "chapters/ch038.txt"
+  },
+  {
+    "chapter": 39,
+    "title": "备高临",
+    "url": "https://mozi.5000yan.com/beigaolin/",
+    "chars": 443,
+    "file": "chapters/ch039.txt"
+  },
+  {
+    "chapter": 40,
+    "title": "备梯",
+    "url": "https://mozi.5000yan.com/beiti/",
+    "chars": 790,
+    "file": "chapters/ch040.txt"
+  },
+  {
+    "chapter": 41,
+    "title": "备水",
+    "url": "https://mozi.5000yan.com/beishui/",
+    "chars": 180,
+    "file": "chapters/ch041.txt"
+  },
+  {
+    "chapter": 42,
+    "title": "备突",
+    "url": "https://mozi.5000yan.com/beitu/",
+    "chars": 116,
+    "file": "chapters/ch042.txt"
+  },
+  {
+    "chapter": 43,
+    "title": "备穴",
+    "url": "https://mozi.5000yan.com/beixue/",
+    "chars": 1766,
+    "file": "chapters/ch043.txt"
+  },
+  {
+    "chapter": 44,
+    "title": "迎敌祠",
+    "url": "https://mozi.5000yan.com/yingdisi/",
+    "chars": 904,
+    "file": "chapters/ch044.txt"
+  },
+  {
+    "chapter": 45,
+    "title": "号令",
+    "url": "https://mozi.5000yan.com/haoling/",
+    "chars": 5354,
+    "file": "chapters/ch045.txt"
+  },
+  {
+    "chapter": 46,
+    "title": "杂守",
+    "url": "https://mozi.5000yan.com/zashou/",
+    "chars": 2165,
+    "file": "chapters/ch046.txt"
+  }
+]
