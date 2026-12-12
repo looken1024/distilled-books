@@ -1,0 +1,163 @@
+[
+  {
+    "chapter": 1,
+    "title": "卷上·徐爱录",
+    "url": "https://chuanxilu.5000yan.com/xuailu/",
+    "chars": 6862,
+    "file": "chapters/ch001.txt"
+  },
+  {
+    "chapter": 2,
+    "title": "卷上·徐爱跋",
+    "url": "https://chuanxilu.5000yan.com/xuaiba/",
+    "chars": 181,
+    "file": "chapters/ch002.txt"
+  },
+  {
+    "chapter": 3,
+    "title": "卷上·陆澄录",
+    "url": "https://chuanxilu.5000yan.com/luchenglu/",
+    "chars": 7408,
+    "file": "chapters/ch003.txt"
+  },
+  {
+    "chapter": 4,
+    "title": "卷上·薛侃录",
+    "url": "https://chuanxilu.5000yan.com/xuekanlu/",
+    "chars": 8953,
+    "file": "chapters/ch004.txt"
+  },
+  {
+    "chapter": 5,
+    "title": "卷中·钱德洪序",
+    "url": "https://chuanxilu.5000yan.com/qdhx/",
+    "chars": 478,
+    "file": "chapters/ch005.txt"
+  },
+  {
+    "chapter": 6,
+    "title": "卷中·答顾东桥书",
+    "url": "https://chuanxilu.5000yan.com/dgdqs/",
+    "chars": 10867,
+    "file": "chapters/ch006.txt"
+  },
+  {
+    "chapter": 7,
+    "title": "卷中·答周道通书",
+    "url": "https://chuanxilu.5000yan.com/dzdts/",
+    "chars": 2565,
+    "file": "chapters/ch007.txt"
+  },
+  {
+    "chapter": 8,
+    "title": "卷中·答陆原静书（一）",
+    "url": "https://chuanxilu.5000yan.com/dlyjs1/",
+    "chars": 729,
+    "file": "chapters/ch008.txt"
+  },
+  {
+    "chapter": 9,
+    "title": "卷中·答陆原静书（二）",
+    "url": "https://chuanxilu.5000yan.com/dlyjs2/",
+    "chars": 5449,
+    "file": "chapters/ch009.txt"
+  },
+  {
+    "chapter": 10,
+    "title": "卷中·答欧阳崇一",
+    "url": "https://chuanxilu.5000yan.com/doycy/",
+    "chars": 2477,
+    "file": "chapters/ch010.txt"
+  },
+  {
+    "chapter": 11,
+    "title": "卷中·答罗整庵少宰书",
+    "url": "https://chuanxilu.5000yan.com/dlzaszs/",
+    "chars": 2724,
+    "file": "chapters/ch011.txt"
+  },
+  {
+    "chapter": 12,
+    "title": "卷中·答聂文蔚（一）",
+    "url": "https://chuanxilu.5000yan.com/dnww1/",
+    "chars": 2108,
+    "file": "chapters/ch012.txt"
+  },
+  {
+    "chapter": 13,
+    "title": "卷中·答聂文蔚（二）",
+    "url": "https://chuanxilu.5000yan.com/dnww2/",
+    "chars": 3606,
+    "file": "chapters/ch013.txt"
+  },
+  {
+    "chapter": 14,
+    "title": "卷中·训蒙大意示教读刘伯颂等",
+    "url": "https://chuanxilu.5000yan.com/xmdysjdlbzd/",
+    "chars": 640,
+    "file": "chapters/ch014.txt"
+  },
+  {
+    "chapter": 15,
+    "title": "卷中·教约",
+    "url": "https://chuanxilu.5000yan.com/jiaoyue/",
+    "chars": 593,
+    "file": "chapters/ch015.txt"
+  },
+  {
+    "chapter": 16,
+    "title": "卷下·陈九川录",
+    "url": "https://chuanxilu.5000yan.com/cjcl/",
+    "chars": 3946,
+    "file": "chapters/ch016.txt"
+  },
+  {
+    "chapter": 17,
+    "title": "卷下·黄直录",
+    "url": "https://chuanxilu.5000yan.com/huangzhilu/",
+    "chars": 2293,
+    "file": "chapters/ch017.txt"
+  },
+  {
+    "chapter": 18,
+    "title": "卷下·黄修易录",
+    "url": "https://chuanxilu.5000yan.com/hxyl/",
+    "chars": 2021,
+    "file": "chapters/ch018.txt"
+  },
+  {
+    "chapter": 19,
+    "title": "卷下·黄省曾录",
+    "url": "https://chuanxilu.5000yan.com/hszl/",
+    "chars": 1520,
+    "file": "chapters/ch019.txt"
+  },
+  {
+    "chapter": 20,
+    "title": "卷下·钱德洪录",
+    "url": "https://chuanxilu.5000yan.com/qdhl/",
+    "chars": 9336,
+    "file": "chapters/ch020.txt"
+  },
+  {
+    "chapter": 21,
+    "title": "卷下·钱德洪附记",
+    "url": "https://chuanxilu.5000yan.com/qdhfj/",
+    "chars": 289,
+    "file": "chapters/ch021.txt"
+  },
+  {
+    "chapter": 22,
+    "title": "卷下·黄以方录",
+    "url": "https://chuanxilu.5000yan.com/hifl/",
+    "chars": 5197,
+    "file": "chapters/ch022.txt"
+  },
+  {
+    "chapter": 23,
+    "title": "卷下·辗转刊行钱德洪跋",
+    "url": "https://chuanxilu.5000yan.com/zzkxqdhb/",
+    "chars": 562,
+    "file": "chapters/ch023.txt"
+  }
+]
