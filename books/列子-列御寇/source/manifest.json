@@ -1,0 +1,58 @@
+[
+  {
+    "chapter": 1,
+    "title": "天瑞篇",
+    "url": "https://liezi.5000yan.com/",
+    "chars": 3871,
+    "file": "chapters/ch001.txt"
+  },
+  {
+    "chapter": 2,
+    "title": "黄帝篇",
+    "url": "https://liezi.5000yan.com/",
+    "chars": 6732,
+    "file": "chapters/ch002.txt"
+  },
+  {
+    "chapter": 3,
+    "title": "周穆王篇",
+    "url": "https://liezi.5000yan.com/",
+    "chars": 3347,
+    "file": "chapters/ch003.txt"
+  },
+  {
+    "chapter": 4,
+    "title": "仲尼篇",
+    "url": "https://liezi.5000yan.com/",
+    "chars": 4150,
+    "file": "chapters/ch004.txt"
+  },
+  {
+    "chapter": 5,
+    "title": "汤问篇",
+    "url": "https://liezi.5000yan.com/",
+    "chars": 6026,
+    "file": "chapters/ch005.txt"
+  },
+  {
+    "chapter": 6,
+    "title": "力命篇",
+    "url": "https://liezi.5000yan.com/",
+    "chars": 3796,
+    "file": "chapters/ch006.txt"
+  },
+  {
+    "chapter": 7,
+    "title": "杨朱篇",
+    "url": "https://liezi.5000yan.com/",
+    "chars": 5129,
+    "file": "chapters/ch007.txt"
+  },
+  {
+    "chapter": 8,
+    "title": "说符篇",
+    "url": "https://liezi.5000yan.com/",
+    "chars": 5920,
+    "file": "chapters/ch008.txt"
+  }
+]
