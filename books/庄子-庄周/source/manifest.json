@@ -1,0 +1,233 @@
+[
+  {
+    "chapter": 1,
+    "title": "内篇·逍遥游",
+    "url": "https://zhuangzi.5000yan.com/xiaoyaoyou/",
+    "chars": 1861,
+    "file": "chapters/ch001.txt"
+  },
+  {
+    "chapter": 2,
+    "title": "内篇·齐物论",
+    "url": "https://zhuangzi.5000yan.com/qiwulun/",
+    "chars": 3666,
+    "file": "chapters/ch002.txt"
+  },
+  {
+    "chapter": 3,
+    "title": "内篇·养生主",
+    "url": "https://zhuangzi.5000yan.com/yangshengzhu/",
+    "chars": 729,
+    "file": "chapters/ch003.txt"
+  },
+  {
+    "chapter": 4,
+    "title": "内篇·人间世",
+    "url": "https://zhuangzi.5000yan.com/renjianshi/",
+    "chars": 3544,
+    "file": "chapters/ch004.txt"
+  },
+  {
+    "chapter": 5,
+    "title": "内篇·德充符",
+    "url": "https://zhuangzi.5000yan.com/dechongfu/",
+    "chars": 2369,
+    "file": "chapters/ch005.txt"
+  },
+  {
+    "chapter": 6,
+    "title": "内篇·大宗师",
+    "url": "https://zhuangzi.5000yan.com/dazongshi/",
+    "chars": 3802,
+    "file": "chapters/ch006.txt"
+  },
+  {
+    "chapter": 7,
+    "title": "内篇·应帝王",
+    "url": "https://zhuangzi.5000yan.com/yingdiwang/",
+    "chars": 1402,
+    "file": "chapters/ch007.txt"
+  },
+  {
+    "chapter": 8,
+    "title": "外篇·骈拇",
+    "url": "https://zhuangzi.5000yan.com/pianmu/",
+    "chars": 1255,
+    "file": "chapters/ch008.txt"
+  },
+  {
+    "chapter": 9,
+    "title": "外篇·马蹄",
+    "url": "https://zhuangzi.5000yan.com/mati/",
+    "chars": 700,
+    "file": "chapters/ch009.txt"
+  },
+  {
+    "chapter": 10,
+    "title": "外篇·胠箧",
+    "url": "https://zhuangzi.5000yan.com/quqie/",
+    "chars": 1521,
+    "file": "chapters/ch010.txt"
+  },
+  {
+    "chapter": 11,
+    "title": "外篇·在宥",
+    "url": "https://zhuangzi.5000yan.com/zaiyou/",
+    "chars": 2865,
+    "file": "chapters/ch011.txt"
+  },
+  {
+    "chapter": 12,
+    "title": "外篇·天地",
+    "url": "https://zhuangzi.5000yan.com/tiandi/",
+    "chars": 3988,
+    "file": "chapters/ch012.txt"
+  },
+  {
+    "chapter": 13,
+    "title": "外篇·天道",
+    "url": "https://zhuangzi.5000yan.com/tiandao/",
+    "chars": 2880,
+    "file": "chapters/ch013.txt"
+  },
+  {
+    "chapter": 14,
+    "title": "外篇·天运",
+    "url": "https://zhuangzi.5000yan.com/tianyun/",
+    "chars": 3125,
+    "file": "chapters/ch014.txt"
+  },
+  {
+    "chapter": 15,
+    "title": "外篇·刻意",
+    "url": "https://zhuangzi.5000yan.com/keyi/",
+    "chars": 808,
+    "file": "chapters/ch015.txt"
+  },
+  {
+    "chapter": 16,
+    "title": "外篇·缮性",
+    "url": "https://zhuangzi.5000yan.com/shanxing/",
+    "chars": 774,
+    "file": "chapters/ch016.txt"
+  },
+  {
+    "chapter": 17,
+    "title": "外篇·秋水",
+    "url": "https://zhuangzi.5000yan.com/qiushui/",
+    "chars": 3544,
+    "file": "chapters/ch017.txt"
+  },
+  {
+    "chapter": 18,
+    "title": "外篇·至乐",
+    "url": "https://zhuangzi.5000yan.com/zhile/",
+    "chars": 1782,
+    "file": "chapters/ch018.txt"
+  },
+  {
+    "chapter": 19,
+    "title": "外篇·达生",
+    "url": "https://zhuangzi.5000yan.com/dasheng/",
+    "chars": 2967,
+    "file": "chapters/ch019.txt"
+  },
+  {
+    "chapter": 20,
+    "title": "外篇·山木",
+    "url": "https://zhuangzi.5000yan.com/shanmu/",
+    "chars": 2759,
+    "file": "chapters/ch020.txt"
+  },
+  {
+    "chapter": 21,
+    "title": "外篇·田子方",
+    "url": "https://zhuangzi.5000yan.com/tianzifang/",
+    "chars": 2777,
+    "file": "chapters/ch021.txt"
+  },
+  {
+    "chapter": 22,
+    "title": "外篇·知北游",
+    "url": "https://zhuangzi.5000yan.com/zhibeiyou/",
+    "chars": 3342,
+    "file": "chapters/ch022.txt"
+  },
+  {
+    "chapter": 23,
+    "title": "杂篇·庚桑楚",
+    "url": "https://zhuangzi.5000yan.com/gengsangchu/",
+    "chars": 3027,
+    "file": "chapters/ch023.txt"
+  },
+  {
+    "chapter": 24,
+    "title": "杂篇·徐无鬼",
+    "url": "https://zhuangzi.5000yan.com/xuwugui/",
+    "chars": 4344,
+    "file": "chapters/ch024.txt"
+  },
+  {
+    "chapter": 25,
+    "title": "杂篇·则阳",
+    "url": "https://zhuangzi.5000yan.com/zeyang/",
+    "chars": 3211,
+    "file": "chapters/ch025.txt"
+  },
+  {
+    "chapter": 26,
+    "title": "杂篇·外物",
+    "url": "https://zhuangzi.5000yan.com/waiwu/",
+    "chars": 1947,
+    "file": "chapters/ch026.txt"
+  },
+  {
+    "chapter": 27,
+    "title": "杂篇·寓言",
+    "url": "https://zhuangzi.5000yan.com/yuyan/",
+    "chars": 1166,
+    "file": "chapters/ch027.txt"
+  },
+  {
+    "chapter": 28,
+    "title": "杂篇·让王",
+    "url": "https://zhuangzi.5000yan.com/rangwang/",
+    "chars": 3372,
+    "file": "chapters/ch028.txt"
+  },
+  {
+    "chapter": 29,
+    "title": "杂篇·盗跖",
+    "url": "https://zhuangzi.5000yan.com/daozhi/",
+    "chars": 3775,
+    "file": "chapters/ch029.txt"
+  },
+  {
+    "chapter": 30,
+    "title": "杂篇·说剑",
+    "url": "https://zhuangzi.5000yan.com/shuojian/",
+    "chars": 1127,
+    "file": "chapters/ch030.txt"
+  },
+  {
+    "chapter": 31,
+    "title": "杂篇·渔父",
+    "url": "https://zhuangzi.5000yan.com/yufu/",
+    "chars": 1928,
+    "file": "chapters/ch031.txt"
+  },
+  {
+    "chapter": 32,
+    "title": "杂篇·列御寇",
+    "url": "https://zhuangzi.5000yan.com/lieyukou/",
+    "chars": 2010,
+    "file": "chapters/ch032.txt"
+  },
+  {
+    "chapter": 33,
+    "title": "杂篇·天下",
+    "url": "https://zhuangzi.5000yan.com/tianxia/",
+    "chars": 3310,
+    "file": "chapters/ch033.txt"
+  }
+]
