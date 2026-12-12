@@ -1,0 +1,135 @@
+[
+  {
+    "chapter": 1,
+    "title": "劝学篇 第一",
+    "url": "https://xunzi.5000yan.com/quanxue/",
+    "chars": 1036,
+    "file": "chapters/ch001.txt"
+  },
+  {
+    "chapter": 2,
+    "title": "修身篇 第二",
+    "url": "https://xunzi.5000yan.com/xiushen/",
+    "chars": 1212,
+    "file": "chapters/ch002.txt"
+  },
+  {
+    "chapter": 3,
+    "title": "不苟篇 第三",
+    "url": "https://xunzi.5000yan.com/bugou/",
+    "chars": 1314,
+    "file": "chapters/ch003.txt"
+  },
+  {
+    "chapter": 4,
+    "title": "荣辱篇 第四",
+    "url": "https://xunzi.5000yan.com/rongru/",
+    "chars": 1213,
+    "file": "chapters/ch004.txt"
+  },
+  {
+    "chapter": 5,
+    "title": "非相篇 第五",
+    "url": "https://xunzi.5000yan.com/feixiang/",
+    "chars": 835,
+    "file": "chapters/ch005.txt"
+  },
+  {
+    "chapter": 6,
+    "title": "非十二子篇 第六",
+    "url": "https://xunzi.5000yan.com/feishierzi/",
+    "chars": 968,
+    "file": "chapters/ch006.txt"
+  },
+  {
+    "chapter": 7,
+    "title": "儒效篇 第八",
+    "url": "https://xunzi.5000yan.com/ruxiao/",
+    "chars": 839,
+    "file": "chapters/ch007.txt"
+  },
+  {
+    "chapter": 8,
+    "title": "王制篇 第九",
+    "url": "https://xunzi.5000yan.com/wangzhi/",
+    "chars": 1089,
+    "file": "chapters/ch008.txt"
+  },
+  {
+    "chapter": 9,
+    "title": "富国篇 第十",
+    "url": "https://xunzi.5000yan.com/fuguo/",
+    "chars": 2088,
+    "file": "chapters/ch009.txt"
+  },
+  {
+    "chapter": 10,
+    "title": "王霸篇 第十一",
+    "url": "https://xunzi.5000yan.com/wangba/",
+    "chars": 1430,
+    "file": "chapters/ch010.txt"
+  },
+  {
+    "chapter": 11,
+    "title": "君道篇第十二",
+    "url": "https://xunzi.5000yan.com/jundao/",
+    "chars": 1608,
+    "file": "chapters/ch011.txt"
+  },
+  {
+    "chapter": 12,
+    "title": "臣道篇 第十三",
+    "url": "https://xunzi.5000yan.com/chendao/",
+    "chars": 1228,
+    "file": "chapters/ch012.txt"
+  },
+  {
+    "chapter": 13,
+    "title": "致士篇 第十四",
+    "url": "https://xunzi.5000yan.com/zhishi/",
+    "chars": 591,
+    "file": "chapters/ch013.txt"
+  },
+  {
+    "chapter": 14,
+    "title": "天论篇 第十七",
+    "url": "https://xunzi.5000yan.com/tianlun/",
+    "chars": 950,
+    "file": "chapters/ch014.txt"
+  },
+  {
+    "chapter": 15,
+    "title": "礼论篇 第十九",
+    "url": "https://xunzi.5000yan.com/lilun/",
+    "chars": 2081,
+    "file": "chapters/ch015.txt"
+  },
+  {
+    "chapter": 16,
+    "title": "乐论篇 第二十本篇",
+    "url": "https://xunzi.5000yan.com/lelun/",
+    "chars": 1097,
+    "file": "chapters/ch016.txt"
+  },
+  {
+    "chapter": 17,
+    "title": "解蔽篇 第二十一",
+    "url": "https://xunzi.5000yan.com/jiebi/",
+    "chars": 1488,
+    "file": "chapters/ch017.txt"
+  },
+  {
+    "chapter": 18,
+    "title": "性恶篇 第二十三",
+    "url": "https://xunzi.5000yan.com/xinge/",
+    "chars": 1775,
+    "file": "chapters/ch018.txt"
+  },
+  {
+    "chapter": 19,
+    "title": "其他篇章",
+    "url": "https://xunzi.5000yan.com/fulu/",
+    "chars": 2128,
+    "file": "chapters/ch019.txt"
+  }
+]
