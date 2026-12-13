@@ -1,0 +1,93 @@
+{
+  "book": "逆向创新",
+  "original_title": "Reverse Innovation: Create Far From Home, Win Everywhere",
+  "author": "Vijay Govindarajan, Chris Trimble",
+  "editions": {
+    "en": "Harvard Business Review Press, 2012-04-10",
+    "note": "中文常译《逆向创新》；本库未取得授权全本"
+  },
+  "source_grade": "B",
+  "fidelity": "medium",
+  "has_full_text": false,
+  "note": "在版书，未取得完整正文。本蒸馏基于作者公开文章、出版社/商学院研究摘要、作者访谈与书评交叉验证；R 段为「要点锚点（大意 + 出处）」，非逐字原文；精确数据与案例细节标 needs_review。",
+  "sources": [
+    {
+      "id": "S01",
+      "title": "How GE Is Disrupting Itself（奇異顛覆自己）",
+      "author": "Jeffrey Immelt, Vijay Govindarajan, Chris Trimble",
+      "type": "hbr-article",
+      "year": 2009,
+      "url": "https://www.hbrtaiwan.com/article/11169/how-ge-is-disrupting-itself",
+      "used_for": "逆向创新定义、与 glocalization 的对比、GE  handheld ECG/ultrasound 案例",
+      "fidelity": "high"
+    },
+    {
+      "id": "S02",
+      "title": "Reverse Innovation（HBS 研究摘要）",
+      "author": "Harvard Business School",
+      "type": "research-summary",
+      "url": "https://www.hbs.edu/faculty/Pages/item.aspx?research=7689",
+      "used_for": "全书主旨、innovate not export、组织与心态是最大障碍、Harman 案例",
+      "fidelity": "high"
+    },
+    {
+      "id": "S03",
+      "title": "Vijay Govindarajan: How Reverse Innovation Can Change the World",
+      "author": "Knowledge at Wharton",
+      "type": "interview",
+      "year": 2012,
+      "url": "https://knowledge.wharton.upenn.edu/article/vijay-govindarajan-how-reverse-innovation-can-change-the-world/",
+      "used_for": "定义、三条含义、五差距、LGT、dominant logic、future is far from home",
+      "fidelity": "high"
+    },
+    {
+      "id": "S04",
+      "title": "Reverse Innovation（Tuck School of Business）",
+      "author": "Tuck School of Business at Dartmouth",
+      "type": "school-article",
+      "url": "https://tuck.dartmouth.edu/news/articles/reverse-type",
+      "used_for": "GE ultrasound 数字、Logitech vs Rapoo、good enough 与价格性能曲线",
+      "fidelity": "high"
+    },
+    {
+      "id": "S05",
+      "title": "Reverse Innovation: Create Far from Home, Win Everywhere（书评）",
+      "author": "Yasser A. Bhatti, South Asian Journal of Business Studies",
+      "type": "book-review",
+      "year": 2014,
+      "url": "https://www.emerald.com/sajbs/article/3/1/102/339753/Reverse-Innovation-Create-Far-from-Home-Win",
+      "used_for": "定义原文、五差距、invasive species 比喻、书的结构评价",
+      "fidelity": "medium"
+    },
+    {
+      "id": "S06",
+      "title": "The Five Paths of Reverse Innovation（章节预览）",
+      "author": "Vijay Govindarajan, Chris Trimble",
+      "type": "publisher-preview",
+      "year": 2012,
+      "url": "https://www.oreilly.com/library/view/reverse-innovation/9781422183984/chapter002.html",
+      "used_for": "megamarkets with microconsumers、五条路径",
+      "fidelity": "medium"
+    },
+    {
+      "id": "S07",
+      "title": "3策略 迅速搶佔新興市場",
+      "author": "洪瑞浩, 工商时报",
+      "type": "news-summary",
+      "year": 2013,
+      "url": "https://www.ctee.com.tw/news/20131226700171-439901",
+      "used_for": "五差距、三条策略、GE 案例的中文概述",
+      "fidelity": "medium"
+    },
+    {
+      "id": "S08",
+      "title": "設計逆向創新",
+      "author": "Amos Winter, Vijay Govindarajan, HBR Taiwan",
+      "type": "hbr-article",
+      "year": 2015,
+      "url": "https://www.hbrtaiwan.com/article/13110/engineering-reverse-innovations",
+      "used_for": "逆向创新的设计原则与后续发展",
+      "fidelity": "medium"
+    }
+  ]
+}
