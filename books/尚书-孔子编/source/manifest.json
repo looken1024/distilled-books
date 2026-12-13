@@ -1,0 +1,30 @@
+[
+  {
+    "chapter": 1,
+    "title": "虞书",
+    "url": "https://shangshu.5000yan.com/",
+    "chars": 4654,
+    "file": "chapters/ch001.txt"
+  },
+  {
+    "chapter": 2,
+    "title": "夏书",
+    "url": "https://shangshu.5000yan.com/",
+    "chars": 2614,
+    "file": "chapters/ch002.txt"
+  },
+  {
+    "chapter": 3,
+    "title": "商书",
+    "url": "https://shangshu.5000yan.com/",
+    "chars": 6252,
+    "file": "chapters/ch003.txt"
+  },
+  {
+    "chapter": 4,
+    "title": "周书",
+    "url": "https://shangshu.5000yan.com/",
+    "chars": 20865,
+    "file": "chapters/ch004.txt"
+  }
+]
