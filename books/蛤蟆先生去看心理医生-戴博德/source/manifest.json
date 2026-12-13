@@ -1,0 +1,83 @@
+{
+  "book": "蛤蟆先生去看心理医生",
+  "original_title": "Counselling for Toads: A Psychological Adventure",
+  "author": "Robert de Board（罗伯特·戴博德）",
+  "editions": {
+    "en": "Routledge, 1997",
+    "zh": "中文版（常见译名《蛤蟆先生去看心理医生》）",
+    "note": "在版书；本库未取得授权全本"
+  },
+  "source_grade": "B",
+  "fidelity": "medium",
+  "has_full_text": false,
+  "note": "在版书，未取得完整正文。本蒸馏基于公开读书笔记、书评与 TA（人际沟通分析）公开理论概述交叉验证；R 段为「要点锚点（大意 + 出处）」，非逐字原文；书中对话细节与页码标 needs_review。",
+  "sources": [
+    {
+      "id": "S01",
+      "title": "人际沟通分析入门 - 读《蛤蟆先生去看心理医生》",
+      "author": "何一涛博客",
+      "type": "book-notes",
+      "year": 2021,
+      "url": "https://heyitao.com/post/reading-hmxsqkxlys/",
+      "used_for": "PAC 自我状态、人生坐标、心理游戏、自证预言",
+      "fidelity": "high"
+    },
+    {
+      "id": "S02",
+      "title": "《蛤蟆先生去看心理医生》读书笔记（豆瓣）",
+      "author": "豆瓣读者",
+      "type": "book-notes",
+      "url": "https://book.douban.com/annotation/133005186/",
+      "used_for": "儿童/父母/成人状态、人生坐标、心理游戏、情商与共生",
+      "fidelity": "medium"
+    },
+    {
+      "id": "S03",
+      "title": "《蛤蟆先生去看心理医生》读书笔记",
+      "author": "法律巴士",
+      "type": "book-notes",
+      "year": 2022,
+      "url": "https://www.lawbus.net/articles/1618.html",
+      "used_for": "11 次面谈结构、五个核心概念、咨询过程",
+      "fidelity": "high"
+    },
+    {
+      "id": "S04",
+      "title": "《蛤蟆先生去看心理医生》读书笔记完整版",
+      "author": "何坤松（简书）",
+      "type": "book-notes",
+      "year": 2022,
+      "url": "https://www.jianshu.com/p/d42042391d9b",
+      "used_for": "面谈流程、情绪温度计、成长阶段",
+      "fidelity": "medium"
+    },
+    {
+      "id": "S05",
+      "title": "蛤蟆先生去看心理医生（知识卡片）",
+      "author": "阿文博客",
+      "type": "book-notes",
+      "year": 2026,
+      "url": "https://www.awen.me/post/b3c57b13.html",
+      "used_for": "PAC 定义、人生坐标四象限、心理游戏表",
+      "fidelity": "high"
+    },
+    {
+      "id": "S06",
+      "title": "《蛤蟆先生去看心理医生》解读报告",
+      "author": "无界图书馆",
+      "type": "book-analysis",
+      "url": "https://bookpress.cc/p/b_g4qaogj4mq1tiou4",
+      "used_for": "理论边界、TA 作为辅助框架而非充分治疗",
+      "fidelity": "medium"
+    },
+    {
+      "id": "S07",
+      "title": "Transactional analysis（公开理论概述）",
+      "author": "公开百科/TA 协会资料",
+      "type": "theory-overview",
+      "url": "https://en.wikipedia.org/wiki/Transactional_analysis",
+      "used_for": "PAC、strokes、games、script、autonomy 的通用定义",
+      "fidelity": "high"
+    }
+  ]
+}
