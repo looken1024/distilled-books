@@ -1,0 +1,524 @@
+[
+  {
+    "index": 1,
+    "volume": "",
+    "title": "序",
+    "chars": 564
+  },
+  {
+    "index": 2,
+    "volume": "卷一",
+    "title": "东都外城",
+    "chars": 484
+  },
+  {
+    "index": 3,
+    "volume": "卷一",
+    "title": "旧京城",
+    "chars": 134
+  },
+  {
+    "index": 4,
+    "volume": "卷一",
+    "title": "河道",
+    "chars": 752
+  },
+  {
+    "index": 5,
+    "volume": "卷一",
+    "title": "大内",
+    "chars": 911
+  },
+  {
+    "index": 6,
+    "volume": "卷一",
+    "title": "内诸司",
+    "chars": 138
+  },
+  {
+    "index": 7,
+    "volume": "卷一",
+    "title": "外诸司",
+    "chars": 436
+  },
+  {
+    "index": 8,
+    "volume": "卷二",
+    "title": "御街",
+    "chars": 134
+  },
+  {
+    "index": 9,
+    "volume": "卷二",
+    "title": "宣德楼前省府宫宇",
+    "chars": 446
+  },
+  {
+    "index": 10,
+    "volume": "卷二",
+    "title": "朱雀门外街巷",
+    "chars": 551
+  },
+  {
+    "index": 11,
+    "volume": "卷二",
+    "title": "州桥夜市",
+    "chars": 302
+  },
+  {
+    "index": 12,
+    "volume": "卷二",
+    "title": "东角楼街巷",
+    "chars": 431
+  },
+  {
+    "index": 13,
+    "volume": "卷二",
+    "title": "潘楼东街巷",
+    "chars": 421
+  },
+  {
+    "index": 14,
+    "volume": "卷二",
+    "title": "酒楼",
+    "chars": 478
+  },
+  {
+    "index": 15,
+    "volume": "卷二",
+    "title": "饮食果子",
+    "chars": 964
+  },
+  {
+    "index": 16,
+    "volume": "卷三",
+    "title": "马行街北诸医铺",
+    "chars": 135
+  },
+  {
+    "index": 17,
+    "volume": "卷三",
+    "title": "大内西右掖门外街巷",
+    "chars": 356
+  },
+  {
+    "index": 18,
+    "volume": "卷三",
+    "title": "大内前州桥东街巷",
+    "chars": 209
+  },
+  {
+    "index": 19,
+    "volume": "卷三",
+    "title": "相国寺内万姓交易",
+    "chars": 369
+  },
+  {
+    "index": 20,
+    "volume": "卷三",
+    "title": "寺东门街巷",
+    "chars": 293
+  },
+  {
+    "index": 21,
+    "volume": "卷三",
+    "title": "上清宫",
+    "chars": 264
+  },
+  {
+    "index": 22,
+    "volume": "卷三",
+    "title": "马行街铺席",
+    "chars": 318
+  },
+  {
+    "index": 23,
+    "volume": "卷三",
+    "title": "般载杂卖",
+    "chars": 460
+  },
+  {
+    "index": 24,
+    "volume": "卷三",
+    "title": "都市钱陌",
+    "chars": 63
+  },
+  {
+    "index": 25,
+    "volume": "卷三",
+    "title": "雇觅人力",
+    "chars": 35
+  },
+  {
+    "index": 26,
+    "volume": "卷三",
+    "title": "防火",
+    "chars": 141
+  },
+  {
+    "index": 27,
+    "volume": "卷三",
+    "title": "天晓诸人入市",
+    "chars": 259
+  },
+  {
+    "index": 28,
+    "volume": "卷三",
+    "title": "诸色杂卖",
+    "chars": 397
+  },
+  {
+    "index": 29,
+    "volume": "卷四",
+    "title": "军头司",
+    "chars": 403
+  },
+  {
+    "index": 30,
+    "volume": "卷四",
+    "title": "皇太子纳妃",
+    "chars": 45
+  },
+  {
+    "index": 31,
+    "volume": "卷四",
+    "title": "公主出降",
+    "chars": 254
+  },
+  {
+    "index": 32,
+    "volume": "卷四",
+    "title": "皇后出乘舆",
+    "chars": 168
+  },
+  {
+    "index": 33,
+    "volume": "卷四",
+    "title": "杂赁",
+    "chars": 75
+  },
+  {
+    "index": 34,
+    "volume": "卷四",
+    "title": "修整杂货及斋僧请道",
+    "chars": 96
+  },
+  {
+    "index": 35,
+    "volume": "卷四",
+    "title": "筵会假赁",
+    "chars": 150
+  },
+  {
+    "index": 36,
+    "volume": "卷四",
+    "title": "会仙酒楼",
+    "chars": 169
+  },
+  {
+    "index": 37,
+    "volume": "卷四",
+    "title": "食店",
+    "chars": 533
+  },
+  {
+    "index": 38,
+    "volume": "卷四",
+    "title": "肉行",
+    "chars": 62
+  },
+  {
+    "index": 39,
+    "volume": "卷四",
+    "title": "饼店",
+    "chars": 116
+  },
+  {
+    "index": 40,
+    "volume": "卷四",
+    "title": "鱼行",
+    "chars": 79
+  },
+  {
+    "index": 41,
+    "volume": "卷五",
+    "title": "民俗",
+    "chars": 402
+  },
+  {
+    "index": 42,
+    "volume": "卷五",
+    "title": "京瓦伎艺",
+    "chars": 496
+  },
+  {
+    "index": 43,
+    "volume": "卷五",
+    "title": "娶妇",
+    "chars": 1205
+  },
+  {
+    "index": 44,
+    "volume": "卷五",
+    "title": "育子",
+    "chars": 378
+  },
+  {
+    "index": 45,
+    "volume": "卷六",
+    "title": "正月",
+    "chars": 187
+  },
+  {
+    "index": 46,
+    "volume": "卷六",
+    "title": "元旦朝会",
+    "chars": 590
+  },
+  {
+    "index": 47,
+    "volume": "卷六",
+    "title": "立春",
+    "chars": 111
+  },
+  {
+    "index": 48,
+    "volume": "卷六",
+    "title": "元宵",
+    "chars": 730
+  },
+  {
+    "index": 49,
+    "volume": "卷六",
+    "title": "十四日车驾幸五岳观",
+    "chars": 544
+  },
+  {
+    "index": 50,
+    "volume": "卷六",
+    "title": "十五日驾诣上清宫",
+    "chars": 18
+  },
+  {
+    "index": 51,
+    "volume": "卷六",
+    "title": "十六日",
+    "chars": 1178
+  },
+  {
+    "index": 52,
+    "volume": "卷六",
+    "title": "收灯都人出城探春",
+    "chars": 543
+  },
+  {
+    "index": 53,
+    "volume": "卷七",
+    "title": "清明节",
+    "chars": 423
+  },
+  {
+    "index": 54,
+    "volume": "卷七",
+    "title": "三月一日开金明池琼林苑",
+    "chars": 646
+  },
+  {
+    "index": 55,
+    "volume": "卷七",
+    "title": "驾幸临水殿观争标锡宴",
+    "chars": 915
+  },
+  {
+    "index": 56,
+    "volume": "卷七",
+    "title": "驾幸琼林苑",
+    "chars": 165
+  },
+  {
+    "index": 57,
+    "volume": "卷七",
+    "title": "驾幸宝津楼宴殿",
+    "chars": 204
+  },
+  {
+    "index": 58,
+    "volume": "卷七",
+    "title": "驾登宝津楼诸军呈百戏",
+    "chars": 1866
+  },
+  {
+    "index": 59,
+    "volume": "卷七",
+    "title": "驾幸射殿射弓",
+    "chars": 92
+  },
+  {
+    "index": 60,
+    "volume": "卷七",
+    "title": "范苑内纵人关扑游戏",
+    "chars": 282
+  },
+  {
+    "index": 61,
+    "volume": "卷七",
+    "title": "驾回仪回",
+    "chars": 411
+  },
+  {
+    "index": 62,
+    "volume": "卷八",
+    "title": "四月八日",
+    "chars": 168
+  },
+  {
+    "index": 63,
+    "volume": "卷八",
+    "title": "端午",
+    "chars": 126
+  },
+  {
+    "index": 64,
+    "volume": "卷八",
+    "title": "六月六日崔府君生日二十四日神保观神生日",
+    "chars": 378
+  },
+  {
+    "index": 65,
+    "volume": "卷八",
+    "title": "是月巷陌杂卖",
+    "chars": 247
+  },
+  {
+    "index": 66,
+    "volume": "卷八",
+    "title": "七夕",
+    "chars": 522
+  },
+  {
+    "index": 67,
+    "volume": "卷八",
+    "title": "中元节",
+    "chars": 317
+  },
+  {
+    "index": 68,
+    "volume": "卷八",
+    "title": "立秋",
+    "chars": 140
+  },
+  {
+    "index": 69,
+    "volume": "卷八",
+    "title": "秋社",
+    "chars": 168
+  },
+  {
+    "index": 70,
+    "volume": "卷八",
+    "title": "中秋",
+    "chars": 147
+  },
+  {
+    "index": 71,
+    "volume": "卷八",
+    "title": "重阳",
+    "chars": 260
+  },
+  {
+    "index": 72,
+    "volume": "卷九",
+    "title": "十月一日",
+    "chars": 70
+  },
+  {
+    "index": 73,
+    "volume": "卷九",
+    "title": "天宁节",
+    "chars": 71
+  },
+  {
+    "index": 74,
+    "volume": "卷九",
+    "title": "宰执亲王宗室百官入内上寿",
+    "chars": 2260
+  },
+  {
+    "index": 75,
+    "volume": "卷九",
+    "title": "立冬",
+    "chars": 87
+  },
+  {
+    "index": 76,
+    "volume": "卷十",
+    "title": "冬至",
+    "chars": 61
+  },
+  {
+    "index": 77,
+    "volume": "卷十",
+    "title": "大礼预教车象",
+    "chars": 247
+  },
+  {
+    "index": 78,
+    "volume": "卷十",
+    "title": "车驾宿大庆殿",
+    "chars": 575
+  },
+  {
+    "index": 79,
+    "volume": "卷十",
+    "title": "驾行仪卫",
+    "chars": 469
+  },
+  {
+    "index": 80,
+    "volume": "卷十",
+    "title": "驾宿太庙奉神主出室",
+    "chars": 262
+  },
+  {
+    "index": 81,
+    "volume": "卷十",
+    "title": "驾诣青城斋宫",
+    "chars": 105
+  },
+  {
+    "index": 82,
+    "volume": "卷十",
+    "title": "驾诣郊坛行礼",
+    "chars": 935
+  },
+  {
+    "index": 83,
+    "volume": "卷十",
+    "title": "郊毕驾回",
+    "chars": 183
+  },
+  {
+    "index": 84,
+    "volume": "卷十",
+    "title": "下赦",
+    "chars": 312
+  },
+  {
+    "index": 85,
+    "volume": "卷十",
+    "title": "驾还择日诣诸宫行谢",
+    "chars": 47
+  },
+  {
+    "index": 86,
+    "volume": "卷十",
+    "title": "十二月",
+    "chars": 390
+  },
+  {
+    "index": 87,
+    "volume": "卷十",
+    "title": "除夕",
+    "chars": 208
+  }
+]
