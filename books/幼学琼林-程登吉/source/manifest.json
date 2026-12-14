@@ -1,0 +1,157 @@
+[
+  {
+    "index": 1,
+    "title": "天文",
+    "chars": 663
+  },
+  {
+    "index": 2,
+    "title": "地舆",
+    "chars": 813
+  },
+  {
+    "index": 3,
+    "title": "岁时",
+    "chars": 963
+  },
+  {
+    "index": 4,
+    "title": "朝廷",
+    "chars": 312
+  },
+  {
+    "index": 5,
+    "title": "文臣",
+    "chars": 897
+  },
+  {
+    "index": 6,
+    "title": "武职",
+    "chars": 468
+  },
+  {
+    "index": 7,
+    "title": "祖孙父子",
+    "chars": 543
+  },
+  {
+    "index": 8,
+    "title": "兄弟",
+    "chars": 299
+  },
+  {
+    "index": 9,
+    "title": "夫妇",
+    "chars": 453
+  },
+  {
+    "index": 10,
+    "title": "叔侄",
+    "chars": 147
+  },
+  {
+    "index": 11,
+    "title": "师生",
+    "chars": 237
+  },
+  {
+    "index": 12,
+    "title": "朋友宾主",
+    "chars": 512
+  },
+  {
+    "index": 13,
+    "title": "婚姻",
+    "chars": 958
+  },
+  {
+    "index": 14,
+    "title": "外戚",
+    "chars": 229
+  },
+  {
+    "index": 15,
+    "title": "老幼寿诞",
+    "chars": 506
+  },
+  {
+    "index": 16,
+    "title": "身体",
+    "chars": 1233
+  },
+  {
+    "index": 17,
+    "title": "衣服",
+    "chars": 502
+  },
+  {
+    "index": 18,
+    "title": "人事",
+    "chars": 2456
+  },
+  {
+    "index": 19,
+    "title": "饮食",
+    "chars": 568
+  },
+  {
+    "index": 20,
+    "title": "宫室",
+    "chars": 465
+  },
+  {
+    "index": 21,
+    "title": "器用",
+    "chars": 680
+  },
+  {
+    "index": 22,
+    "title": "珍宝",
+    "chars": 520
+  },
+  {
+    "index": 23,
+    "title": "贫富",
+    "chars": 428
+  },
+  {
+    "index": 24,
+    "title": "疾病死丧",
+    "chars": 895
+  },
+  {
+    "index": 25,
+    "title": "文事",
+    "chars": 954
+  },
+  {
+    "index": 26,
+    "title": "科第",
+    "chars": 829
+  },
+  {
+    "index": 27,
+    "title": "技艺",
+    "chars": 323
+  },
+  {
+    "index": 28,
+    "title": "讼狱",
+    "chars": 434
+  },
+  {
+    "index": 29,
+    "title": "释道鬼神",
+    "chars": 750
+  },
+  {
+    "index": 30,
+    "title": "鸟兽",
+    "chars": 1644
+  },
+  {
+    "index": 31,
+    "title": "花木",
+    "chars": 763
+  }
+]
