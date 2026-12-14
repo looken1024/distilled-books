@@ -1,0 +1,52 @@
+[
+  {
+    "index": 1,
+    "volume": "卷一",
+    "chars": 1646
+  },
+  {
+    "index": 2,
+    "volume": "卷二",
+    "chars": 2032
+  },
+  {
+    "index": 3,
+    "volume": "卷三",
+    "chars": 1896
+  },
+  {
+    "index": 4,
+    "volume": "卷四",
+    "chars": 1568
+  },
+  {
+    "index": 5,
+    "volume": "卷五",
+    "chars": 1534
+  },
+  {
+    "index": 6,
+    "volume": "卷六",
+    "chars": 3436
+  },
+  {
+    "index": 7,
+    "volume": "卷七",
+    "chars": 1606
+  },
+  {
+    "index": 8,
+    "volume": "卷八",
+    "chars": 997
+  },
+  {
+    "index": 9,
+    "volume": "卷九",
+    "chars": 2504
+  },
+  {
+    "index": 10,
+    "volume": "卷十",
+    "chars": 1955
+  }
+]
