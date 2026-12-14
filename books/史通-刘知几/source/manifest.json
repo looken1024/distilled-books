@@ -1,0 +1,252 @@
+[
+  {
+    "index": 1,
+    "title": "原序",
+    "chars": 331
+  },
+  {
+    "index": 2,
+    "title": "内篇 六家第一",
+    "chars": 3525
+  },
+  {
+    "index": 3,
+    "title": "内篇 二体第二",
+    "chars": 974
+  },
+  {
+    "index": 4,
+    "title": "内篇 载言第三",
+    "chars": 621
+  },
+  {
+    "index": 5,
+    "title": "内篇 本纪第四",
+    "chars": 774
+  },
+  {
+    "index": 6,
+    "title": "内篇 世家第五",
+    "chars": 695
+  },
+  {
+    "index": 7,
+    "title": "内篇 列传第六",
+    "chars": 835
+  },
+  {
+    "index": 8,
+    "title": "内篇 表历第七",
+    "chars": 701
+  },
+  {
+    "index": 9,
+    "title": "内篇 书志第八",
+    "chars": 4169
+  },
+  {
+    "index": 10,
+    "title": "内篇 论赞第九",
+    "chars": 1130
+  },
+  {
+    "index": 11,
+    "title": "内篇 序例第十",
+    "chars": 991
+  },
+  {
+    "index": 12,
+    "title": "内篇 题目第十一",
+    "chars": 1076
+  },
+  {
+    "index": 13,
+    "title": "内篇 断限第十二",
+    "chars": 1197
+  },
+  {
+    "index": 14,
+    "title": "内篇 编次第十三",
+    "chars": 1104
+  },
+  {
+    "index": 15,
+    "title": "内篇 称谓第十四",
+    "chars": 1532
+  },
+  {
+    "index": 16,
+    "title": "内篇 采撰第十五",
+    "chars": 1282
+  },
+  {
+    "index": 17,
+    "title": "内篇 载文第十六",
+    "chars": 1751
+  },
+  {
+    "index": 18,
+    "title": "内篇 补注第十七",
+    "chars": 878
+  },
+  {
+    "index": 19,
+    "title": "内篇 因习第十八",
+    "chars": 1439
+  },
+  {
+    "index": 20,
+    "title": "内篇 邑里第十九",
+    "chars": 804
+  },
+  {
+    "index": 21,
+    "title": "内篇 言语第二十",
+    "chars": 1635
+  },
+  {
+    "index": 22,
+    "title": "内篇 浮词第二十一",
+    "chars": 1463
+  },
+  {
+    "index": 23,
+    "title": "内篇 叙事第二十二",
+    "chars": 4273
+  },
+  {
+    "index": 24,
+    "title": "内篇 品藻第二十三",
+    "chars": 1239
+  },
+  {
+    "index": 25,
+    "title": "内篇 直书第二十四",
+    "chars": 743
+  },
+  {
+    "index": 26,
+    "title": "内篇 曲笔第二十五",
+    "chars": 1359
+  },
+  {
+    "index": 27,
+    "title": "内篇 鉴识第二十六",
+    "chars": 986
+  },
+  {
+    "index": 28,
+    "title": "内篇 探赜第二十七",
+    "chars": 1902
+  },
+  {
+    "index": 29,
+    "title": "内篇 摸拟第二十八",
+    "chars": 2462
+  },
+  {
+    "index": 30,
+    "title": "内篇 书事第二十九",
+    "chars": 1997
+  },
+  {
+    "index": 31,
+    "title": "内篇 人物第三十",
+    "chars": 1222
+  },
+  {
+    "index": 32,
+    "title": "内篇 覈才第三十一",
+    "chars": 979
+  },
+  {
+    "index": 33,
+    "title": "内篇 序传第三十二",
+    "chars": 1002
+  },
+  {
+    "index": 34,
+    "title": "内篇 烦省第三十三",
+    "chars": 1278
+  },
+  {
+    "index": 35,
+    "title": "内篇 杂述第三十四",
+    "chars": 2001
+  },
+  {
+    "index": 36,
+    "title": "内篇 辨职第三十五",
+    "chars": 996
+  },
+  {
+    "index": 37,
+    "title": "内篇 自叙第三十六",
+    "chars": 2348
+  },
+  {
+    "index": 38,
+    "title": "外篇 史官建置第一",
+    "chars": 3531
+  },
+  {
+    "index": 39,
+    "title": "外篇 古今正史第二",
+    "chars": 8154
+  },
+  {
+    "index": 40,
+    "title": "外篇 疑古第三",
+    "chars": 3773
+  },
+  {
+    "index": 41,
+    "title": "外篇 惑经第四",
+    "chars": 3178
+  },
+  {
+    "index": 42,
+    "title": "外篇 申左第五",
+    "chars": 2771
+  },
+  {
+    "index": 43,
+    "title": "外篇 点繁第六",
+    "chars": 4740
+  },
+  {
+    "index": 44,
+    "title": "外篇 杂说上第七",
+    "chars": 4614
+  },
+  {
+    "index": 45,
+    "title": "外篇 杂说中第八",
+    "chars": 3365
+  },
+  {
+    "index": 46,
+    "title": "外篇 杂说下第九",
+    "chars": 4045
+  },
+  {
+    "index": 47,
+    "title": "外篇 汉书五行志错误第十",
+    "chars": 4343
+  },
+  {
+    "index": 48,
+    "title": "外篇 汉书五行志杂驳第十一",
+    "chars": 2868
+  },
+  {
+    "index": 49,
+    "title": "外篇 暗惑第十二",
+    "chars": 4054
+  },
+  {
+    "index": 50,
+    "title": "外篇 忤时第十三",
+    "chars": 2373
+  }
+]
