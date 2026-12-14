@@ -1,0 +1,302 @@
+[
+  {
+    "index": 1,
+    "title": "文师第一",
+    "chars": 676
+  },
+  {
+    "index": 2,
+    "title": "盈虚第二",
+    "chars": 407
+  },
+  {
+    "index": 3,
+    "title": "国务第三",
+    "chars": 260
+  },
+  {
+    "index": 4,
+    "title": "大礼第四",
+    "chars": 270
+  },
+  {
+    "index": 5,
+    "title": "明传第五",
+    "chars": 171
+  },
+  {
+    "index": 6,
+    "title": "六守第六",
+    "chars": 338
+  },
+  {
+    "index": 7,
+    "title": "守土第七",
+    "chars": 288
+  },
+  {
+    "index": 8,
+    "title": "守国第八",
+    "chars": 264
+  },
+  {
+    "index": 9,
+    "title": "上贤第九",
+    "chars": 688
+  },
+  {
+    "index": 10,
+    "title": "举贤第十",
+    "chars": 250
+  },
+  {
+    "index": 11,
+    "title": "赏罚第十一",
+    "chars": 109
+  },
+  {
+    "index": 12,
+    "title": "发启第十二",
+    "chars": 566
+  },
+  {
+    "index": 13,
+    "title": "文启第十三",
+    "chars": 437
+  },
+  {
+    "index": 14,
+    "title": "文伐第十四",
+    "chars": 586
+  },
+  {
+    "index": 15,
+    "title": "顺启第十五",
+    "chars": 213
+  },
+  {
+    "index": 16,
+    "title": "兵道第十六",
+    "chars": 311
+  },
+  {
+    "index": 17,
+    "title": "三疑第十七",
+    "chars": 295
+  },
+  {
+    "index": 18,
+    "title": "王翼第十八",
+    "chars": 605
+  },
+  {
+    "index": 19,
+    "title": "论将第十九",
+    "chars": 371
+  },
+  {
+    "index": 20,
+    "title": "选将第二十",
+    "chars": 363
+  },
+  {
+    "index": 21,
+    "title": "立将第二十一",
+    "chars": 486
+  },
+  {
+    "index": 22,
+    "title": "将威第二十二",
+    "chars": 135
+  },
+  {
+    "index": 23,
+    "title": "励军第二十三",
+    "chars": 280
+  },
+  {
+    "index": 24,
+    "title": "阴符第二十四",
+    "chars": 231
+  },
+  {
+    "index": 25,
+    "title": "阴书第二十五",
+    "chars": 166
+  },
+  {
+    "index": 26,
+    "title": "军势第二十六",
+    "chars": 511
+  },
+  {
+    "index": 27,
+    "title": "奇兵第二十七",
+    "chars": 638
+  },
+  {
+    "index": 28,
+    "title": "五音第二十八",
+    "chars": 394
+  },
+  {
+    "index": 29,
+    "title": "兵征第二十九",
+    "chars": 448
+  },
+  {
+    "index": 30,
+    "title": "农器第三十",
+    "chars": 347
+  },
+  {
+    "index": 31,
+    "title": "军用第三十一",
+    "chars": 1185
+  },
+  {
+    "index": 32,
+    "title": "三阵第三十二",
+    "chars": 98
+  },
+  {
+    "index": 33,
+    "title": "疾战第三十三",
+    "chars": 151
+  },
+  {
+    "index": 34,
+    "title": "必出第三十四",
+    "chars": 518
+  },
+  {
+    "index": 35,
+    "title": "军略第三十五",
+    "chars": 303
+  },
+  {
+    "index": 36,
+    "title": "临境第三十六",
+    "chars": 297
+  },
+  {
+    "index": 37,
+    "title": "动静第三十七",
+    "chars": 359
+  },
+  {
+    "index": 38,
+    "title": "金鼓第三十八",
+    "chars": 307
+  },
+  {
+    "index": 39,
+    "title": "绝道第三十九",
+    "chars": 308
+  },
+  {
+    "index": 40,
+    "title": "略地第四十",
+    "chars": 424
+  },
+  {
+    "index": 41,
+    "title": "火战第四十一",
+    "chars": 274
+  },
+  {
+    "index": 42,
+    "title": "垒虚第四十二",
+    "chars": 205
+  },
+  {
+    "index": 43,
+    "title": "林战第四十三",
+    "chars": 207
+  },
+  {
+    "index": 44,
+    "title": "突战第四十四",
+    "chars": 397
+  },
+  {
+    "index": 45,
+    "title": "敌强第四十五",
+    "chars": 303
+  },
+  {
+    "index": 46,
+    "title": "敌武第四十六",
+    "chars": 279
+  },
+  {
+    "index": 47,
+    "title": "乌云山兵第四十七",
+    "chars": 276
+  },
+  {
+    "index": 48,
+    "title": "乌云泽兵第四十八",
+    "chars": 423
+  },
+  {
+    "index": 49,
+    "title": "少众第四十九",
+    "chars": 242
+  },
+  {
+    "index": 50,
+    "title": "分险第五十",
+    "chars": 267
+  },
+  {
+    "index": 51,
+    "title": "分合第五十一",
+    "chars": 164
+  },
+  {
+    "index": 52,
+    "title": "武锋第五十二",
+    "chars": 177
+  },
+  {
+    "index": 53,
+    "title": "练士第五十三",
+    "chars": 346
+  },
+  {
+    "index": 54,
+    "title": "教战第五十四",
+    "chars": 196
+  },
+  {
+    "index": 55,
+    "title": "均兵第五十五",
+    "chars": 546
+  },
+  {
+    "index": 56,
+    "title": "武车士第五十六",
+    "chars": 101
+  },
+  {
+    "index": 57,
+    "title": "武骑士第五十七",
+    "chars": 106
+  },
+  {
+    "index": 58,
+    "title": "战车第五十八",
+    "chars": 480
+  },
+  {
+    "index": 59,
+    "title": "战骑第五十九",
+    "chars": 640
+  },
+  {
+    "index": 60,
+    "title": "战步第六十",
+    "chars": 1797
+  }
+]

@@ -1,0 +1,49 @@
+战步第六十
+武王问太公曰：“步兵与车骑战奈何？”太公曰：“步兵与车骑战者，必依丘陵险阻，长兵强弩居前，短兵弱弩居后，更发更止。敌之车骑虽众而至，坚阵疾战，材士强弩，以备我后。”
+ 武王曰：“吾无丘陵，又无险阻。敌人之至，既众且武，车骑翼我两旁，猎我前后。吾三军恐惧，乱败而走，为之奈何？”
+ 太公曰：“令我士卒为行马，木蒺莉，置牛马队伍，为四武冲阵；望敌车骑将来，均置蒺莉；掘地匝后，广深五尺，名曰命笼。人操行马进步，阑车以为垒，推而前后，立而为屯；材士强弩，备我左右。然后令我三军，皆疾战而不解。”武王曰：“善哉。”
+ 标题：六韬(简) 六韜(繁)[github]作者：[周] 姜尚外部数据库：Chinese Text Project: ctp:liu-tao, ctp:wb659228, ctp:wb387797, ctp:wb259454, ctp:wb451320 | Kanripo: KR3b0002/SBCK, KR3b0002/WYG附加信息：2025-09-15 转换自「殆知阁」GitHub 仓库中的 txt 版本
+目录 > 子藏 > 兵家
+daizhige.org 由 Xi Shi Du Liu Studio 友情维护。
+数据来自 GitHub 「殆知阁」开源项目。欢迎提交反馈。
+ 首页 | 目录浏览 | 
+历史人物查询 | 汉字部件检索 | 万年历 | 
+维基共享资源中文书检索new | GitHub | 关于本站 | 更新日志
+ function convertUTCTimesToLocal() {
+ const userTimeZone = Intl.DateTimeFormat().resolvedOptions().timeZone;
+ document.querySelectorAll('.utc-time').forEach(element => {
+ const utcTimeString = element.textContent.trim();
+ try {
+ const utcDate = new Date(utcTimeString);
+ if (isNaN(utcDate.getTime())) {
+ return;
+ }
+ // Get timezone name
+ const parts = new Intl.DateTimeFormat('en', {
+ timeZone: userTimeZone,
+ timeZoneName: 'short'
+ }).formatToParts(utcDate);
+ const timeZoneName = parts.find(part => part.type === 'timeZoneName')?.value || '';
+ // Format date and time in YYYY-MM-DD HH:mm:ss format
+ const dateTimeWithoutTZ = utcDate.toLocaleString('sv-SE', {
+ timeZone: userTimeZone,
+ year: 'numeric',
+ month: '2-digit',
+ day: '2-digit',
+ hour: '2-digit',
+ minute: '2-digit',
+ second: '2-digit',
+ hour12: false
+ });
+ element.textContent = dateTimeWithoutTZ + ' ' + timeZoneName;
+ // Show original UTC time on hover
+ element.title = 'Original UTC time: ' + utcTimeString;
+ } catch (error) {
+ console.warn('Time conversion failed:', utcTimeString, error);
+ }
+ });
+ }
+ // 页面加载后转换时间
+ document.addEventListener('DOMContentLoaded', function() {
+ convertUTCTimesToLocal();
+ });
