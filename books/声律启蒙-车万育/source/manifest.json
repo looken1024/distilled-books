@@ -1,0 +1,452 @@
+[
+  {
+    "index": 1,
+    "rhyme": "一 东",
+    "chars": 92
+  },
+  {
+    "index": 2,
+    "rhyme": "一 东",
+    "chars": 92
+  },
+  {
+    "index": 3,
+    "rhyme": "一 东",
+    "chars": 94
+  },
+  {
+    "index": 4,
+    "rhyme": "二 冬",
+    "chars": 92
+  },
+  {
+    "index": 5,
+    "rhyme": "二 冬",
+    "chars": 94
+  },
+  {
+    "index": 6,
+    "rhyme": "二 冬",
+    "chars": 94
+  },
+  {
+    "index": 7,
+    "rhyme": "三 江",
+    "chars": 94
+  },
+  {
+    "index": 8,
+    "rhyme": "三 江",
+    "chars": 94
+  },
+  {
+    "index": 9,
+    "rhyme": "三 江",
+    "chars": 92
+  },
+  {
+    "index": 10,
+    "rhyme": "四 支",
+    "chars": 94
+  },
+  {
+    "index": 11,
+    "rhyme": "四 支",
+    "chars": 94
+  },
+  {
+    "index": 12,
+    "rhyme": "四 支",
+    "chars": 92
+  },
+  {
+    "index": 13,
+    "rhyme": "五 微",
+    "chars": 94
+  },
+  {
+    "index": 14,
+    "rhyme": "五 微",
+    "chars": 92
+  },
+  {
+    "index": 15,
+    "rhyme": "五 微",
+    "chars": 92
+  },
+  {
+    "index": 16,
+    "rhyme": "六 鱼",
+    "chars": 94
+  },
+  {
+    "index": 17,
+    "rhyme": "六 鱼",
+    "chars": 94
+  },
+  {
+    "index": 18,
+    "rhyme": "六 鱼",
+    "chars": 92
+  },
+  {
+    "index": 19,
+    "rhyme": "七 虞",
+    "chars": 94
+  },
+  {
+    "index": 20,
+    "rhyme": "七 虞",
+    "chars": 92
+  },
+  {
+    "index": 21,
+    "rhyme": "七 虞",
+    "chars": 92
+  },
+  {
+    "index": 22,
+    "rhyme": "八 齐",
+    "chars": 94
+  },
+  {
+    "index": 23,
+    "rhyme": "八 齐",
+    "chars": 94
+  },
+  {
+    "index": 24,
+    "rhyme": "八 齐",
+    "chars": 94
+  },
+  {
+    "index": 25,
+    "rhyme": "九 佳",
+    "chars": 92
+  },
+  {
+    "index": 26,
+    "rhyme": "九 佳",
+    "chars": 94
+  },
+  {
+    "index": 27,
+    "rhyme": "九 佳",
+    "chars": 92
+  },
+  {
+    "index": 28,
+    "rhyme": "十 灰",
+    "chars": 92
+  },
+  {
+    "index": 29,
+    "rhyme": "十 灰",
+    "chars": 92
+  },
+  {
+    "index": 30,
+    "rhyme": "十 灰",
+    "chars": 92
+  },
+  {
+    "index": 31,
+    "rhyme": "十一 真",
+    "chars": 94
+  },
+  {
+    "index": 32,
+    "rhyme": "十一 真",
+    "chars": 94
+  },
+  {
+    "index": 33,
+    "rhyme": "十一 真",
+    "chars": 92
+  },
+  {
+    "index": 34,
+    "rhyme": "十二 文",
+    "chars": 94
+  },
+  {
+    "index": 35,
+    "rhyme": "十二 文",
+    "chars": 94
+  },
+  {
+    "index": 36,
+    "rhyme": "十二 文",
+    "chars": 92
+  },
+  {
+    "index": 37,
+    "rhyme": "十三 元",
+    "chars": 92
+  },
+  {
+    "index": 38,
+    "rhyme": "十三 元",
+    "chars": 94
+  },
+  {
+    "index": 39,
+    "rhyme": "十三 元",
+    "chars": 92
+  },
+  {
+    "index": 40,
+    "rhyme": "十四 寒",
+    "chars": 94
+  },
+  {
+    "index": 41,
+    "rhyme": "十四 寒",
+    "chars": 92
+  },
+  {
+    "index": 42,
+    "rhyme": "十四 寒",
+    "chars": 94
+  },
+  {
+    "index": 43,
+    "rhyme": "十五 删",
+    "chars": 94
+  },
+  {
+    "index": 44,
+    "rhyme": "十五 删",
+    "chars": 90
+  },
+  {
+    "index": 45,
+    "rhyme": "十五 删",
+    "chars": 94
+  },
+  {
+    "index": 46,
+    "rhyme": "一 先",
+    "chars": 92
+  },
+  {
+    "index": 47,
+    "rhyme": "一 先",
+    "chars": 94
+  },
+  {
+    "index": 48,
+    "rhyme": "一 先",
+    "chars": 92
+  },
+  {
+    "index": 49,
+    "rhyme": "二 萧",
+    "chars": 94
+  },
+  {
+    "index": 50,
+    "rhyme": "二 萧",
+    "chars": 94
+  },
+  {
+    "index": 51,
+    "rhyme": "二 萧",
+    "chars": 94
+  },
+  {
+    "index": 52,
+    "rhyme": "三 肴",
+    "chars": 92
+  },
+  {
+    "index": 53,
+    "rhyme": "三 肴",
+    "chars": 92
+  },
+  {
+    "index": 54,
+    "rhyme": "三 肴",
+    "chars": 94
+  },
+  {
+    "index": 55,
+    "rhyme": "四 豪",
+    "chars": 92
+  },
+  {
+    "index": 56,
+    "rhyme": "四 豪",
+    "chars": 94
+  },
+  {
+    "index": 57,
+    "rhyme": "四 豪",
+    "chars": 92
+  },
+  {
+    "index": 58,
+    "rhyme": "五 歌",
+    "chars": 92
+  },
+  {
+    "index": 59,
+    "rhyme": "五 歌",
+    "chars": 94
+  },
+  {
+    "index": 60,
+    "rhyme": "五 歌",
+    "chars": 94
+  },
+  {
+    "index": 61,
+    "rhyme": "六 麻",
+    "chars": 92
+  },
+  {
+    "index": 62,
+    "rhyme": "六 麻",
+    "chars": 94
+  },
+  {
+    "index": 63,
+    "rhyme": "六 麻",
+    "chars": 90
+  },
+  {
+    "index": 64,
+    "rhyme": "七 阳",
+    "chars": 92
+  },
+  {
+    "index": 65,
+    "rhyme": "七 阳",
+    "chars": 94
+  },
+  {
+    "index": 66,
+    "rhyme": "七 阳",
+    "chars": 92
+  },
+  {
+    "index": 67,
+    "rhyme": "八 庚",
+    "chars": 92
+  },
+  {
+    "index": 68,
+    "rhyme": "八 庚",
+    "chars": 94
+  },
+  {
+    "index": 69,
+    "rhyme": "八 庚",
+    "chars": 94
+  },
+  {
+    "index": 70,
+    "rhyme": "九 青",
+    "chars": 94
+  },
+  {
+    "index": 71,
+    "rhyme": "九 青",
+    "chars": 94
+  },
+  {
+    "index": 72,
+    "rhyme": "九 青",
+    "chars": 90
+  },
+  {
+    "index": 73,
+    "rhyme": "十 蒸",
+    "chars": 94
+  },
+  {
+    "index": 74,
+    "rhyme": "十 蒸",
+    "chars": 94
+  },
+  {
+    "index": 75,
+    "rhyme": "十 蒸",
+    "chars": 92
+  },
+  {
+    "index": 76,
+    "rhyme": "十一 尤",
+    "chars": 94
+  },
+  {
+    "index": 77,
+    "rhyme": "十一 尤",
+    "chars": 92
+  },
+  {
+    "index": 78,
+    "rhyme": "十一 尤",
+    "chars": 94
+  },
+  {
+    "index": 79,
+    "rhyme": "十二 侵",
+    "chars": 94
+  },
+  {
+    "index": 80,
+    "rhyme": "十二 侵",
+    "chars": 94
+  },
+  {
+    "index": 81,
+    "rhyme": "十二 侵",
+    "chars": 94
+  },
+  {
+    "index": 82,
+    "rhyme": "十三 覃",
+    "chars": 94
+  },
+  {
+    "index": 83,
+    "rhyme": "十三 覃",
+    "chars": 94
+  },
+  {
+    "index": 84,
+    "rhyme": "十三 覃",
+    "chars": 94
+  },
+  {
+    "index": 85,
+    "rhyme": "十四 盐",
+    "chars": 94
+  },
+  {
+    "index": 86,
+    "rhyme": "十四 盐",
+    "chars": 94
+  },
+  {
+    "index": 87,
+    "rhyme": "十四 盐",
+    "chars": 94
+  },
+  {
+    "index": 88,
+    "rhyme": "十五 咸",
+    "chars": 92
+  },
+  {
+    "index": 89,
+    "rhyme": "十五 咸",
+    "chars": 94
+  },
+  {
+    "index": 90,
+    "rhyme": "十五 咸",
+    "chars": 92
+  }
+]
